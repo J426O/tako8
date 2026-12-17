@@ -1,7 +1,7 @@
 # Seriously
 
 - Status: freigegeben
-- Im Terminal geprüft: noch nicht
+- Im Terminal geprüft: ja, 2026-12-17
 - Quelle: Seriously Brillenanimation Entwurf 04
 - Freigegebene Fassung: Entwurf 04
 

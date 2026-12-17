@@ -1,7 +1,7 @@
 # Reboot UP
 
 - Status: freigegeben
-- Im Terminal geprüft: noch nicht
+- Im Terminal geprüft: ja, 2026-12-17
 - Quelle: Reboot UP Entwurf 01
 - Freigegebene Fassung: Entwurf 01
 

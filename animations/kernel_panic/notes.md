@@ -1,7 +1,7 @@
 # Kernel Panic
 
 - Status: freigegeben
-- Im Terminal geprüft: noch nicht
+- Im Terminal geprüft: ja, 2026-12-17
 - Quelle: Kernel Panic Entwurf 02
 - Freigegebene Fassung: Entwurf 02
 

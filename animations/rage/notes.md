@@ -1,7 +1,7 @@
 # Rage
 
 - Status: freigegeben
-- Im Terminal geprüft: noch nicht
+- Im Terminal geprüft: ja, 2026-12-17
 - Quelle: Bash-Fassung 0.10 aus dem Prüfstand
 
 ## Umzug

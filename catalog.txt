@@ -11,76 +11,76 @@
 #
 # Den Status trägt nur Jango ein.
 
-alternating           | Alternating             | freigegeben   | offen | Bash-Fassung 0.6 aus dem Prüfstand
-bad_encounter         | Bad Encounter           | freigegeben   | offen | Bad Encounter Entwurf 01
-beam_me_up            | Beam Me Up              | freigegeben   | offen | Beam Me Up Entwurf 01
-binary_crash          | Binary Crash            | freigegeben   | offen | Bash-Fassung 0.8 aus dem Prüfstand
-bottle_hide           | Bottle Hide             | freigegeben   | offen | Motion Lab 18
+alternating           | Alternating             | freigegeben   | ok    | Bash-Fassung 0.6 aus dem Prüfstand
+bad_encounter         | Bad Encounter           | freigegeben   | ok    | Bad Encounter Entwurf 01
+beam_me_up            | Beam Me Up              | freigegeben   | ok    | Beam Me Up Entwurf 01
+binary_crash          | Binary Crash            | freigegeben   | ok    | Bash-Fassung 0.8 aus dem Prüfstand
+bottle_hide           | Bottle Hide             | freigegeben   | ok    | Motion Lab 18
 braindance            | Braindance              | ueberarbeiten | offen | Motion Lab 28
 bubblegum             | Bubblegum               | freigegeben   | offen | Augenstudie Entwurf 01
 bubblegum_cool        | Bubblegum Cool          | freigegeben   | offen | Bash-Fassung 0.7 aus dem Prüfstand
-bubblegum_fail        | Bubblegum Fail          | freigegeben   | offen | Bubblegum Fail Brillenanimation Entwurf 02
-bubblegum_lift        | Bubblegum Lift          | freigegeben   | offen | Bubblegum Lift Entwurf 02
-camouflage            | Camouflage              | freigegeben   | offen | Bewegungsstudie Entwurf 01
-chewing               | Chewing                 | freigegeben   | offen | Bash-Fassung 0.6 aus dem Prüfstand
-coin_spin             | Coin Spin               | freigegeben   | offen | Motion Lab 54
-corrupted             | Corrupted               | freigegeben   | offen | Corrupted Entwurf 02
-crazy_itch            | Crazy Itch              | freigegeben   | offen | Crazy Itch Entwurf 02
-curious               | Curious                 | freigegeben   | offen | Curious Entwurf 01
+bubblegum_fail        | Bubblegum Fail          | freigegeben   | ok    | Bubblegum Fail Brillenanimation Entwurf 02
+bubblegum_lift        | Bubblegum Lift          | freigegeben   | ok    | Bubblegum Lift Entwurf 02
+camouflage            | Camouflage              | freigegeben   | ok    | Bewegungsstudie Entwurf 01
+chewing               | Chewing                 | freigegeben   | ok    | Bash-Fassung 0.6 aus dem Prüfstand
+coin_spin             | Coin Spin               | freigegeben   | ok    | Motion Lab 54
+corrupted             | Corrupted               | freigegeben   | ok    | Corrupted Entwurf 02
+crazy_itch            | Crazy Itch              | freigegeben   | ok    | Crazy Itch Entwurf 02
+curious               | Curious                 | freigegeben   | ok    | Curious Entwurf 01
 cyber_ink             | Cyber Ink               | freigegeben   | offen | Bash-Fassung 0.10 aus dem Prüfstand
 dark_ink              | Dark Ink                | ueberarbeiten | offen | Original Two Face
 data_leak             | Data Leak               | freigegeben   | offen | Data Leak Entwurf 02
-double_scratch        | Double Scratch          | freigegeben   | offen | Bash-Fassung 0.6 aus dem Prüfstand
+double_scratch        | Double Scratch          | freigegeben   | ok    | Bash-Fassung 0.6 aus dem Prüfstand
 error_loop            | Error Loop              | freigegeben   | offen | Error Loop Entwurf 01
-explosion             | Explosion               | freigegeben   | offen | Explosion Entwurf 02
-face_massage          | Face Massage            | freigegeben   | offen | Bash-Fassung 0.6 aus dem Prüfstand
-face_rub              | Face Rub                | freigegeben   | offen | Bash-Fassung 0.6 aus dem Prüfstand
-facepalm              | Facepalm                | freigegeben   | offen | Facepalm Entwurf 01
-fidget                | Fidget                  | freigegeben   | offen | Bash-Fassung 0.10 aus dem Prüfstand
-full_spread           | Full Spread             | freigegeben   | offen | Bash-Fassung 0.10 aus dem Prüfstand
+explosion             | Explosion               | freigegeben   | ok    | Explosion Entwurf 02
+face_massage          | Face Massage            | freigegeben   | ok    | Bash-Fassung 0.6 aus dem Prüfstand
+face_rub              | Face Rub                | freigegeben   | ok    | Bash-Fassung 0.6 aus dem Prüfstand
+facepalm              | Facepalm                | freigegeben   | ok    | Facepalm Entwurf 01
+fidget                | Fidget                  | freigegeben   | ok    | Bash-Fassung 0.10 aus dem Prüfstand
+full_spread           | Full Spread             | freigegeben   | ok    | Bash-Fassung 0.10 aus dem Prüfstand
 gravity               | Gravity                 | freigegeben   | offen | Bash-Fassung 0.10 aus dem Prüfstand
-grooming              | Grooming                | freigegeben   | offen | Bash-Fassung 0.6 aus dem Prüfstand
-head_scratch          | Head Scratch            | freigegeben   | offen | Bash-Fassung 0.6 aus dem Prüfstand
-hover                 | Hover                   | freigegeben   | offen | Motion Lab 02
-impatient             | Impatient               | freigegeben   | offen | Bash-Fassung 0.3 aus dem Prüfstand
-katana                | Katana                  | freigegeben   | offen | Motion Lab 15
-kernel_panic          | Kernel Panic            | freigegeben   | offen | Kernel Panic Entwurf 02
-mantis_blades         | Mantis Blades           | freigegeben   | offen | Motion Lab 10
-meltdown              | Meltdown                | freigegeben   | offen | Bash-Fassung 0.9 aus dem Prüfstand
-mitosis               | Mitosis                 | freigegeben   | offen | Mitosis Outbreak Entwurf 02
+grooming              | Grooming                | freigegeben   | ok    | Bash-Fassung 0.6 aus dem Prüfstand
+head_scratch          | Head Scratch            | freigegeben   | ok    | Bash-Fassung 0.6 aus dem Prüfstand
+hover                 | Hover                   | freigegeben   | ok    | Motion Lab 02
+impatient             | Impatient               | freigegeben   | ok    | Bash-Fassung 0.3 aus dem Prüfstand
+katana                | Katana                  | freigegeben   | ok    | Motion Lab 15
+kernel_panic          | Kernel Panic            | freigegeben   | ok    | Kernel Panic Entwurf 02
+mantis_blades         | Mantis Blades           | freigegeben   | ok    | Motion Lab 10
+meltdown              | Meltdown                | freigegeben   | ok    | Bash-Fassung 0.9 aus dem Prüfstand
+mitosis               | Mitosis                 | freigegeben   | ok    | Mitosis Outbreak Entwurf 02
 neural_overload       | Neural Overload         | ueberarbeiten | offen | Motion Lab 32
 outbreak              | Outbreak                | freigegeben   | offen | Mitosis Outbreak Entwurf 02
-overclock             | Overclock               | freigegeben   | offen | Overclock Entwurf 01
-portal                | Portal                  | freigegeben   | offen | Motion Lab 36
+overclock             | Overclock               | freigegeben   | ok    | Overclock Entwurf 01
+portal                | Portal                  | freigegeben   | ok    | Motion Lab 36
 purple_ink            | Purple Ink              | ueberarbeiten | offen | Original Two Face
-rage                  | Rage                    | freigegeben   | offen | Bash-Fassung 0.10 aus dem Prüfstand
-ready                 | Ready                   | freigegeben   | offen | Bash-Fassung 0.6 aus dem Prüfstand
-reboot                | Reboot                  | freigegeben   | offen | Reboot Entwurf 02
-reboot_up             | Reboot UP               | freigegeben   | offen | Reboot UP Entwurf 01
+rage                  | Rage                    | freigegeben   | ok    | Bash-Fassung 0.10 aus dem Prüfstand
+ready                 | Ready                   | freigegeben   | ok    | Bash-Fassung 0.6 aus dem Prüfstand
+reboot                | Reboot                  | freigegeben   | ok    | Reboot Entwurf 02
+reboot_up             | Reboot UP               | freigegeben   | ok    | Reboot UP Entwurf 01
 red_alert_xl          | Red Alert XL            | ueberarbeiten | offen | Alert XL Entwurf 02
-rock_on               | Rock On                 | freigegeben   | offen | Rock On Brillenanimation Entwurf 01
-rock_on_xl            | Rock On XL              | freigegeben   | offen | Rock On XL Brillenanimation Entwurf 05
-scanning              | Scanning                | freigegeben   | offen | Scanning Entwurf 01
-scratch               | Scratch                 | freigegeben   | offen | Bash-Fassung 0.6 aus dem Prüfstand
-seriously             | Seriously               | freigegeben   | offen | Seriously Brillenanimation Entwurf 04
-short_circuit         | Short Circuit           | freigegeben   | offen | Short Circuit Entwurf 01
-signal_lost           | Signal Lost             | freigegeben   | offen | Signal Lost Entwurf 02
-sleep                 | Sleep                   | freigegeben   | offen | Bash-Fassung 0.6 aus dem Prüfstand
+rock_on               | Rock On                 | freigegeben   | ok    | Rock On Brillenanimation Entwurf 01
+rock_on_xl            | Rock On XL              | freigegeben   | ok    | Rock On XL Brillenanimation Entwurf 05
+scanning              | Scanning                | freigegeben   | ok    | Scanning Entwurf 01
+scratch               | Scratch                 | freigegeben   | ok    | Bash-Fassung 0.6 aus dem Prüfstand
+seriously             | Seriously               | freigegeben   | ok    | Seriously Brillenanimation Entwurf 04
+short_circuit         | Short Circuit           | freigegeben   | ok    | Short Circuit Entwurf 01
+signal_lost           | Signal Lost             | freigegeben   | ok    | Signal Lost Entwurf 02
+sleep                 | Sleep                   | freigegeben   | ok    | Bash-Fassung 0.6 aus dem Prüfstand
 sneak                 | Sneak                   | freigegeben   | offen | Motion Lab 54
 spread                | Spread                  | freigegeben   | offen | Bash-Fassung 0.6 aus dem Prüfstand
 squeeze_through       | Squeeze Through         | freigegeben   | offen | Motion Lab 51
 squish                | Squish                  | freigegeben   | offen | Bash-Fassung 0.10 aus dem Prüfstand
-stomp                 | Stomp                   | freigegeben   | offen | Bewegungsstudie Entwurf 01
+stomp                 | Stomp                   | freigegeben   | ok    | Bewegungsstudie Entwurf 01
 streamline            | Streamline              | freigegeben   | offen | Bash-Fassung 0.10 aus dem Prüfstand
 swim_left             | Swim Left               | freigegeben   | offen | Motion Lab 09
 swim_right            | Swim Right              | freigegeben   | offen | Motion Lab 09
 turbo_escape_left     | Turbo Escape Left       | freigegeben   | offen | Bash-Fassung 0.10 aus dem Prüfstand
 turbo_escape_left_ink | Turbo Escape Left – Ink | ueberarbeiten | offen | Bash-Fassung 0.10 aus dem Prüfstand
-two_face              | Two Face                | freigegeben   | offen | Two Face Entwurf 01
+two_face              | Two Face                | freigegeben   | ok    | Two Face Entwurf 01
 victory               | Victory                 | freigegeben   | offen | Celebration Vergleich 05
 victory_xl            | Victory XL              | freigegeben   | offen | Celebration Vergleich 05
-walk                  | Walk                    | freigegeben   | offen | Motion Lab 02
-walk_backlook         | Walk Backlook           | freigegeben   | offen | Motion Lab 02
-working               | Working                 | freigegeben   | offen | Bewegungsstudie Entwurf 01
-yawn                  | Yawn                    | freigegeben   | offen | Augenstudie Entwurf 01
+walk                  | Walk                    | freigegeben   | ok    | Motion Lab 02
+walk_backlook         | Walk Backlook           | freigegeben   | ok    | Motion Lab 02
+working               | Working                 | freigegeben   | ok    | Bewegungsstudie Entwurf 01
+yawn                  | Yawn                    | freigegeben   | ok    | Augenstudie Entwurf 01
 yellow_alert_xl       | Yellow Alert XL         | ueberarbeiten | offen | Alert XL Entwurf 02

@@ -1,7 +1,7 @@
 # Scanning
 
 - Status: freigegeben
-- Im Terminal geprüft: noch nicht
+- Im Terminal geprüft: ja, 2026-12-17
 - Quelle: Scanning Entwurf 01
 - Freigegebene Fassung: Entwurf 01
 

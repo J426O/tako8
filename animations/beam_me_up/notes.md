@@ -1,7 +1,7 @@
 # Beam Me Up
 
 - Status: freigegeben
-- Im Terminal geprüft: noch nicht
+- Im Terminal geprüft: ja, 2026-12-17
 - Quelle: Beam Me Up Entwurf 01
 - Freigegebene Fassung: Entwurf 01
 
