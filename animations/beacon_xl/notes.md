@@ -1,7 +1,7 @@
 # Beacon XL
 
 - Status: freigegeben
-- Im Terminal geprüft: noch nicht
+- Im Terminal geprüft: ja, 2026-12-17
 - Quelle: Beacon XL Entwurf 01
 - Freigegebene Fassung: Entwurf 01
 

@@ -12,8 +12,8 @@
 # Den Status trägt nur Jango ein.
 
 alternating           | Alternating             | freigegeben   | ok    | Bash-Fassung 0.6 aus dem Prüfstand
-bad_encounter         | Bad Encounter           | freigegeben   | ok    | Bad Encounter Entwurf 01
-beacon_xl             | Beacon XL               | freigegeben   | offen | Beacon XL Entwurf 01
+bad_encounter         | Bad Encounter           | freigegeben   | offen | Bad Encounter Entwurf 01
+beacon_xl             | Beacon XL               | freigegeben   | ok    | Beacon XL Entwurf 01
 beam_me_up            | Beam Me Up              | freigegeben   | offen | Beam Me Up Entwurf 01
 binary_crash          | Binary Crash            | freigegeben   | ok    | Bash-Fassung 0.8 aus dem Prüfstand
 bottle_hide           | Bottle Hide             | freigegeben   | ok    | Motion Lab 18
@@ -25,9 +25,9 @@ bubblegum_lift        | Bubblegum Lift          | freigegeben   | offen | Bubble
 camouflage            | Camouflage              | freigegeben   | offen | Bewegungsstudie Entwurf 01
 chewing               | Chewing                 | freigegeben   | ok    | Bash-Fassung 0.6 aus dem Prüfstand
 coin_spin             | Coin Spin               | freigegeben   | ok    | Motion Lab 54
-corrupted             | Corrupted               | freigegeben   | offen | Corrupted Entwurf 02
-crazy_itch            | Crazy Itch              | freigegeben   | offen | Crazy Itch Entwurf 02
-curious               | Curious                 | freigegeben   | offen | Curious Entwurf 01
+corrupted             | Corrupted               | freigegeben   | ok    | Corrupted Entwurf 02
+crazy_itch            | Crazy Itch              | freigegeben   | ok    | Crazy Itch Entwurf 02
+curious               | Curious                 | freigegeben   | ok    | Curious Entwurf 01
 cyber_ink             | Cyber Ink               | freigegeben   | offen | Bash-Fassung 0.10 aus dem Prüfstand
 dark_ink              | Dark Ink                | ueberarbeiten | offen | Original Two Face
 data_leak             | Data Leak               | freigegeben   | offen | Data Leak Entwurf 02
@@ -70,17 +70,17 @@ signal_lost           | Signal Lost             | freigegeben   | offen | Signal
 sleep                 | Sleep                   | freigegeben   | ok    | Bash-Fassung 0.6 aus dem Prüfstand
 squeeze_through       | Squeeze Through         | freigegeben   | offen | Motion Lab 51
 squish                | Squish                  | freigegeben   | offen | Bash-Fassung 0.10 aus dem Prüfstand
-stomp                 | Stomp                   | freigegeben   | offen | Bewegungsstudie Entwurf 01
+stomp                 | Stomp                   | freigegeben   | ok    | Bewegungsstudie Entwurf 01
 streamline            | Streamline              | freigegeben   | offen | Bash-Fassung 0.10 aus dem Prüfstand
 swim_left             | Swim Left               | freigegeben   | offen | Motion Lab 09
 swim_right            | Swim Right              | freigegeben   | offen | Motion Lab 09
 turbo_escape_left     | Turbo Escape Left       | freigegeben   | offen | Bash-Fassung 0.10 aus dem Prüfstand
 turbo_escape_left_ink | Turbo Escape Left – Ink | ueberarbeiten | offen | Bash-Fassung 0.10 aus dem Prüfstand
-two_face              | Two Face                | freigegeben   | offen | Two Face Entwurf 01
+two_face              | Two Face                | freigegeben   | ok    | Two Face Entwurf 01
 victory               | Victory                 | freigegeben   | offen | Celebration Vergleich 05
 victory_xl            | Victory XL              | freigegeben   | offen | Celebration Vergleich 05
 walk                  | Walk                    | freigegeben   | ok    | Motion Lab 02
-walk_backlook         | Walk Backlook           | freigegeben   | ok    | Motion Lab 02
-working               | Working                 | freigegeben   | offen | Bewegungsstudie Entwurf 01
+walk_backlook         | Walk Backlook           | freigegeben   | offen | Motion Lab 02
+working               | Working                 | freigegeben   | ok    | Bewegungsstudie Entwurf 01
 yawn                  | Yawn                    | freigegeben   | offen | Augenstudie Entwurf 01
 yellow_alert_xl       | Yellow Alert XL         | ueberarbeiten | offen | Alert XL Entwurf 02

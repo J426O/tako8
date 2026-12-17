@@ -1,7 +1,7 @@
 # Bad Encounter
 
 - Status: freigegeben
-- Im Terminal geprüft: ja, 2026-12-17
+- Im Terminal geprüft: noch nicht
 - Quelle: Bad Encounter Entwurf 01
 - Freigegebene Fassung: Entwurf 01
 

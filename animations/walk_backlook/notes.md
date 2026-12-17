@@ -1,7 +1,7 @@
 # Walk Backlook
 
 - Status: freigegeben
-- Im Terminal geprüft: ja, 2026-12-17
+- Im Terminal geprüft: noch nicht
 - Quelle: Motion Lab 02
 
 ## Umzug
