@@ -4,7 +4,7 @@
 #                  zum schnellen Anschauen speichern
 #
 # Autoren:  J426O, Claude (Anthropic) Opus 5.5
-# Version:  1.1
+# Version:  1.2
 # Datum:    2026-12-17
 #
 # Beschreibung:
@@ -22,7 +22,9 @@
 #   ./tools/tako_render.sh --nur-abspielen <name> nur abspielen
 #   ./tools/tako_render.sh --nur-gif <name>      nur das GIF erzeugen
 #   ./tools/tako_render.sh --alle                alle GIFs neu erzeugen
-#   ./tools/tako_render.sh --pruefen             alle .txt auf Fehler prüfen
+#   ./tools/tako_render.sh --pruefen             alle .txt auf Fehler prüfen,
+#                                                dazu Hinweise zu Anfang und Ende
+#   ./tools/tako_render.sh --rechts <name>       abspielen als TAKO rechts
 #   ./tools/tako_render.sh --hilfe               Hilfe anzeigen (auch -h)
 #   <name> ist der Ordnername, z. B. beam_me_up, oder der Pfad zur .txt.
 #
@@ -44,14 +46,17 @@
 #   animations/<name>/<name>.gif   die Vorschau, wird hier erzeugt
 #   FORMAT.md                      Aufbau der .txt
 #
+# Änderungen in 1.2:
+#   - neu: --rechts spielt die Animation gespiegelt ab, für TAKO rechts
+#   - --pruefen zeigt zusätzlich Hinweise, wenn eine Animation nicht so
+#     beginnt oder endet, wie es ihre Art verlangt
+#
 # Änderungen in 1.1:
 #   - aufgeräumt, keine sichtbare Änderung: Lesen der Animationsdatei und
 #     Bauen der Bilder liegen jetzt in tools/tako_common.sh, das auch
 #     tako_playground.sh nutzt
 #
-# Änderungen in 1.0:
-#   - erste Version: Abspielen im Terminal, GIF über ImageMagick, Prüfen
-#     aller Animationsdateien
+# Ältere Änderungen: siehe changelog.txt
 
 # Nicht jede Hilfsvariable wird überall genutzt, deshalb keine Warnung
 # für ungenutzte Variablen
@@ -62,7 +67,7 @@
 # ---------------------------------------------------------------
 
 # Version des Scripts
-VERSION="1.1"
+VERSION="1.2"
 
 # Zeichenzählung in UTF-8
 export LC_CTYPE=C.UTF-8
@@ -70,6 +75,7 @@ export LC_CTYPE=C.UTF-8
 # Farben für eigene Meldungen
 ROT=$'\e[1;31m'
 GRUEN=$'\e[32m'
+GELB=$'\e[33m'
 GEDAEMPFT=$'\e[2m'
 RESET=$'\e[0m'
 
@@ -106,7 +112,9 @@ hilfe_zeigen() {
     echo "  --nur-abspielen <name>  nur im Terminal abspielen"
     echo "  --nur-gif <name>        nur das GIF erzeugen"
     echo "  --alle                  alle GIFs neu erzeugen"
-    echo "  --pruefen               alle Animationsdateien auf Fehler prüfen"
+    echo "  --pruefen               alle Animationsdateien auf Fehler prüfen,"
+    echo "                          dazu Hinweise zu Anfang und Ende"
+    echo "  --rechts                beim Abspielen TAKO rechts, gespiegelt"
     echo "  --hilfe                 Diese Hilfe anzeigen"
     echo
     echo "<name> ist der Ordnername unter animations, z. B. beam_me_up, oder"
@@ -295,6 +303,7 @@ if [ "$EUID" -eq 0 ]; then
 fi
 
 AKTION=beides
+SEITE=links
 NAME=""
 for parameter in "$@"; do
     case $parameter in
@@ -303,6 +312,7 @@ for parameter in "$@"; do
         --nur-gif) AKTION=gif ;;
         --alle) AKTION=alle ;;
         --pruefen) AKTION=pruefen ;;
+        --rechts) SEITE=rechts ;;
         -*)
             fehler "Unbekannter Parameter: $parameter"
             echo
@@ -316,6 +326,7 @@ case $AKTION in
     alle|pruefen)
         [ "$AKTION" = alle ] && { imagemagick_finden || exit 1; }
         fehlerzahl=0
+        hinweiszahl=0
         anzahl=0
         for datei in "$ANIM_ORDNER"/*/*.txt; do
             [ -f "$datei" ] || continue
@@ -324,6 +335,11 @@ case $AKTION in
                 gif_zu_datei "$datei" || fehlerzahl=$((fehlerzahl + 1))
             elif datei_lesen "$datei"; then
                 printf '  %s✔%s %s %s%d Bilder%s\n' "$GRUEN" "$RESET" "${datei#"$ANIM_ORDNER"/}" "$GEDAEMPFT" "${#F_MS[@]}" "$RESET"
+                anfang_ende_pruefen
+                for warnung in "${WARNUNGEN[@]}"; do
+                    printf '      %s▲ %s%s\n' "$GELB" "$warnung" "$RESET"
+                done
+                (( ${#WARNUNGEN[@]} )) && hinweiszahl=$((hinweiszahl + 1))
             else
                 fehlerzahl=$((fehlerzahl + 1))
             fi
@@ -334,6 +350,9 @@ case $AKTION in
             exit 1
         fi
         echo "Alle $anzahl Animationen in Ordnung."
+        if (( hinweiszahl )); then
+            printf '%s%d davon beginnen oder enden nicht so, wie es ihre Art verlangt.%s\n' "$GELB" "$hinweiszahl" "$RESET"
+        fi
         exit 0 ;;
 esac
 
@@ -349,6 +368,16 @@ if [ "$AKTION" != abspielen ]; then
     gif_schreiben "${ANIM_DATEI%.txt}.gif" || exit 1
 fi
 if [ "$AKTION" != gif ]; then
+    # TAKO rechts: gespiegelt oder aus einer eigenen Datei <name>_right.txt
+    if [ "$SEITE" = rechts ]; then
+        if [ "$A_SPIEGELN" = nein ]; then
+            if [ -f "${ANIM_DATEI%.txt}_right.txt" ]; then
+                datei_lesen "${ANIM_DATEI%.txt}_right.txt" || exit 1
+            fi
+        else
+            bilder_spiegeln
+        fi
+    fi
     abspielen || exit $?
     terminal_zurueck
     trap - EXIT

@@ -3,6 +3,7 @@
 
 name    Coin Spin
 width   20
+anchor  0
 source  Motion Lab 54
 
 color d #FFFFFF

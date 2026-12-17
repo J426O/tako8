@@ -3,6 +3,7 @@
 
 name    Scanning
 width   10
+anchor  0
 source  Scanning Entwurf 01
 
 frame 1000

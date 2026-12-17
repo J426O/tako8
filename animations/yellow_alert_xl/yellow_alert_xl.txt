@@ -3,12 +3,13 @@
 
 name    Yellow Alert XL
 width   10
+anchor  0
 source  Alert XL Entwurf 02
 
 color d #FFD34D
 color e #FFF4B0
 
-frame 1400
+frame 500
 0011111100
 0112222110
 1222222221
@@ -73,3 +74,4 @@ frame 110
 1222222221
 1121221211
 1201201021
+frame 900 = 1

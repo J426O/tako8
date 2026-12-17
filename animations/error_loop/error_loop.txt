@@ -3,9 +3,10 @@
 
 name    Error Loop
 width   10
+anchor  0
 source  Error Loop Entwurf 01
 
-frame 2550
+frame 1350
 0011111100
 0112222110
 1222222221
@@ -95,3 +96,4 @@ frame 1500
 frame 160 = 22
 frame 200 = 21
 frame 200 = 20
+frame 1200 = 1

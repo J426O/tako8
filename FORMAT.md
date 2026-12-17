@@ -4,19 +4,48 @@ Jede Animation liegt in einem eigenen Ordner unter `animations/`:
 
 ```
 animations/beam_me_up/
-├── beam_me_up.txt    Pixel und Ablauf, die einzige Quelle
-├── beam_me_up.gif    Vorschau, wird aus der .txt erzeugt
-└── notes.md          Wünsche und Entscheidungen zu dieser Animation
+├── beam_me_up.txt        Pixel und Ablauf, die einzige Quelle
+├── beam_me_up.gif        Vorschau, wird aus der .txt erzeugt
+├── beam_me_up_right.txt  nur in Ausnahmen: eigene Fassung für TAKO rechts
+└── notes.md              Wünsche und Entscheidungen zu dieser Animation
 ```
 
 Die `.txt` ist eine reine Textdatei. Zeilen mit `#` am Anfang und leere Zeilen
 werden übergangen.
+
+## Grundsätze
+
+- **TAKO schaut immer nach innen, zum Inhalt.** Steht er links im Terminal,
+  schaut er nach rechts; steht er rechts, schaut er nach links.
+- **Gezeichnet wird nur die linke Fassung.** TAKO rechts entsteht beim
+  Abspielen durch Spiegeln, die Füße eingeschlossen. Zeichen über dem Bild
+  werden nicht gespiegelt, nur ihre Stelle.
+- **Es gibt genau ein Ruhebild, Ready:**
+
+  ```
+  0011111100
+  0112222110
+  1222222221
+  1243224321
+  1222222221
+  0122222210
+  1121221211
+  1201201021
+  ```
+
+- **Jede Animation beginnt und endet mit Ready, an derselben Stelle,** damit
+  sich alle Animationen aneinanderreihen lassen. Ausnahmen regelt `kind`.
+- **Der Abstand zum Rand gehört nicht in die Datei.** Die Datei sagt nur, in
+  welcher Spalte TAKOs Körper beginnt (`anchor`); den Abstand zum Rand gibt
+  erst das Abspielen dazu.
 
 ## Kopf
 
 ```
 name    Beam Me Up
 width   54
+anchor  0
+kind    normal
 source  Motion Lab 41, Entwurf 01
 ```
 
@@ -24,7 +53,30 @@ source  Motion Lab 41, Entwurf 01
 |----------|---------------------------------------------------------------|
 | `name`   | Name der Animation wie in `catalog.txt`                       |
 | `width`  | Breite in Pixeln, also Terminalspalten; jede Pixelzeile ist so lang |
+| `anchor` | Spalte, in der TAKOs Körper im Ruhebild beginnt, Vorgabe 0. Effekte dürfen links davon nach außen ragen. |
+| `kind`   | Art der Animation, Vorgabe `normal`, siehe unten               |
+| `mirror` | `no`, wenn die Animation für TAKO rechts nicht gespiegelt werden darf, Vorgabe `yes` |
 | `source` | woher die Animation stammt, nur zur Information                |
+
+## Arten
+
+| `kind`     | Anfang                    | Ende                                        |
+|------------|---------------------------|---------------------------------------------|
+| `normal`   | Ready an `anchor`         | Ready an `anchor`                           |
+| `switch`   | Ready an `anchor`         | gespiegeltes Ready: TAKO steht jetzt auf der anderen Seite |
+| `exit`     | Ready an `anchor`         | leer: TAKO hat das Bild verlassen            |
+| `entrance` | leer                      | Ready an `anchor`: TAKO kommt herein         |
+
+Ein Abgang (`exit`) braucht immer einen passenden Auftritt (`entrance`).
+`tools/tako_render.sh --pruefen` und der Playground zeigen an, wenn Anfang
+oder Ende nicht zur Art passen.
+
+## Ausnahmen beim Spiegeln
+
+Hat eine Animation etwas, das eine feste Seite hat, zum Beispiel ein Katana in
+einer bestimmten Hand, bekommt sie `mirror no`. Liegt dann im Ordner eine
+`<name>_right.txt`, wird für TAKO rechts diese Datei genommen; sonst läuft die
+Animation rechts ungespiegelt.
 
 ## Farben
 
@@ -46,6 +98,8 @@ alle Animationen:
 | `a`     | `#FF8E1E` | Hellorange                      |
 | `b`     | `#424242` | Grau                            |
 | `c`     | `#363636` | Dunkelgrau                      |
+
+Pupillen sind immer `3`, die Sonnenbrille ist `5`.
 
 Weitere Farben legt eine Animation selbst fest, mit den Zeichen `d` bis `z`:
 

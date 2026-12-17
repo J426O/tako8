@@ -3,6 +3,7 @@
 
 name    Overclock
 width   10
+anchor  0
 source  Overclock Entwurf 01
 
 frame 900

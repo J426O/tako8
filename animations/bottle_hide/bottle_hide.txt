@@ -3,6 +3,7 @@
 
 name    Bottle Hide
 width   28
+anchor  0
 source  Motion Lab 18
 
 frame 140

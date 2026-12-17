@@ -3,6 +3,8 @@
 
 name    Swim Right
 width   60
+anchor  0
+kind    exit
 source  Motion Lab 09
 
 frame 420

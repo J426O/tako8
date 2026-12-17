@@ -4,7 +4,7 @@
 #                  lesen und ein Bild in Terminalzeilen umwandeln
 #
 # Autoren:  J426O, Claude (Anthropic) Opus 5.5
-# Version:  1.0
+# Version:  1.1
 # Datum:    2026-12-17
 #
 # Beschreibung:
@@ -14,6 +14,10 @@
 #
 # Dateien:
 #   tools/tako_common.sh   dieser gemeinsame Code
+#
+# Änderungen in 1.1:
+#   - neu: anchor, kind und mirror in der Animationsdatei, Spiegeln für
+#     TAKO rechts, Prüfen von Anfang und Ende, Bild als Ausschnitt bauen
 #
 # Änderungen in 1.0:
 #   - erste Version: aus tako_render.sh 1.0 herausgelöst
@@ -31,9 +35,17 @@ declare -A GRUNDFARBE=(
     [7]=08FF83 [8]=0883FF [9]=83FF08 [a]=FF8E1E [b]=424242 [c]=363636
 )
 
-# Daten der gelesenen Animation
+# Ruhebild Ready, gezeichnet für TAKO links mit Blick nach rechts; jede
+# Animation beginnt und endet damit, siehe FORMAT.md
+READY_BILD=(0011111100 0112222110 1222222221 1243224321 1222222221 0122222210 1121221211 1201201021)
+
+# Daten der gelesenen Animation: Name, Breite, Spalte des Körpers, Art
+# (normal, switch, exit, entrance) und ob rechts gespiegelt wird
 A_NAME=""
 A_BREITE=0
+A_ANKER=0
+A_ART=normal
+A_SPIEGELN=ja
 declare -A FARBE=()
 F_MS=()
 F_ZEILEN=()
@@ -47,13 +59,17 @@ fehler() {
 
 # Animationsdatei lesen und prüfen
 # Aufruf:   datei_lesen <pfad>
-# Ergebnis: A_NAME, A_BREITE, FARBE, F_MS, F_ZEILEN, F_TEXT;
-#           Rückgabewert 1 = Fehler in der Datei, Meldung schon ausgegeben
+# Ergebnis: A_NAME, A_BREITE, A_ANKER, A_ART, A_SPIEGELN, FARBE, F_MS,
+#           F_ZEILEN, F_TEXT; Rückgabewert 1 = Fehler in der Datei, Meldung
+#           schon ausgegeben
 datei_lesen() {
     local datei=$1 zeile nr=0 i=-1 rest wort zeichen hex zahl
     local -a pixel=()
     A_NAME=""
     A_BREITE=0
+    A_ANKER=0
+    A_ART=normal
+    A_SPIEGELN=ja
     FARBE=()
     F_MS=()
     F_ZEILEN=()
@@ -93,6 +109,27 @@ datei_lesen() {
                 fi
                 A_BREITE=$rest ;;
             source) ;;
+            anchor)
+                if [[ ! $rest =~ ^[0-9]+$ ]]; then
+                    fehler "$datei, Zeile $nr: anchor muss eine Zahl sein"
+                    return 1
+                fi
+                A_ANKER=$rest ;;
+            kind)
+                case $rest in
+                    normal|switch|exit|entrance) A_ART=$rest ;;
+                    *)
+                        fehler "$datei, Zeile $nr: kind ist normal, switch, exit oder entrance"
+                        return 1 ;;
+                esac ;;
+            mirror)
+                case $rest in
+                    yes) A_SPIEGELN=ja ;;
+                    no) A_SPIEGELN=nein ;;
+                    *)
+                        fehler "$datei, Zeile $nr: mirror ist yes oder no"
+                        return 1 ;;
+                esac ;;
             color)
                 read -r zeichen hex <<< "$rest"
                 if [[ ! $zeichen =~ ^[d-z]$ || ! $hex =~ ^#[0-9A-Fa-f]{6}$ ]]; then
@@ -160,15 +197,111 @@ datei_lesen() {
         fi
         alle=${alle//$zeichen/}
     done
+    if (( A_ANKER + 10 > A_BREITE )); then
+        fehler "$datei: anchor $A_ANKER passt nicht in width $A_BREITE"
+        return 1
+    fi
     [ -z "$A_NAME" ] && A_NAME=$(basename -- "$datei" .txt)
     return 0
 }
 
-# Ein Bild in vier Terminalzeilen mit Halbblöcken umwandeln
-# Aufruf:   bild_bauen <index>
+# Alle Bilder der gelesenen Animation spiegeln, für TAKO rechts mit Blick
+# nach links. Zeichen über dem Bild bleiben lesbar, nur ihre Stelle wird
+# gespiegelt.
+# Aufruf:   bilder_spiegeln
+bilder_spiegeln() {
+    local n zeile cx cy fz text neu
+    local -a reihe
+    for ((n = 0; n < ${#F_MS[@]}; n++)); do
+        read -ra reihe <<< "${F_ZEILEN[n]}"
+        F_ZEILEN[n]=$(printf '%s\n' "${reihe[@]}" | rev | tr '\n' ' ')
+        F_ZEILEN[n]=${F_ZEILEN[n]% }
+        if [ -n "${F_TEXT[n]}" ]; then
+            neu=""
+            while read -r cx cy fz text; do
+                [ -z "$cx" ] && continue
+                neu+="$((A_BREITE - cx - ${#text})) $cy $fz $text"$'\n'
+            done <<< "${F_TEXT[n]}"
+            F_TEXT[n]=$neu
+        fi
+    done
+    A_ANKER=$((A_BREITE - A_ANKER - 10))
+}
+
+# Suchen, ob ein Bild genau das Ruhebild zeigt und sonst nichts
+# Aufruf:   ruhe_finden <index> [gespiegelt]
+# Ergebnis: RUHE_SPALTE (Spalte des Körpers, -1 = kein Ruhebild,
+#           -2 = Bild ist leer)
+ruhe_finden() {
+    local n=$1 gespiegelt=${2:-0} c y r ok
+    local -a reihe vorlage
+    read -ra reihe <<< "${F_ZEILEN[n]}"
+    RUHE_SPALTE=-1
+    if [[ "${reihe[*]}" =~ ^[0\ ]+$ ]] && [ -z "${F_TEXT[n]}" ]; then
+        RUHE_SPALTE=-2
+        return
+    fi
+    vorlage=("${READY_BILD[@]}")
+    if (( gespiegelt )); then
+        mapfile -t vorlage < <(printf '%s\n' "${READY_BILD[@]}" | rev)
+    fi
+    [ -n "${F_TEXT[n]}" ] && return
+    for ((c = 0; c + 10 <= A_BREITE; c++)); do
+        ok=1
+        for ((y = 0; y < 8; y++)); do
+            r=${reihe[y]}
+            if [ "${r:c:10}" != "${vorlage[y]}" ] || [[ ! ${r:0:c}${r:c+10} =~ ^0*$ ]]; then
+                ok=0
+                break
+            fi
+        done
+        if (( ok )); then
+            RUHE_SPALTE=$c
+            return
+        fi
+    done
+}
+
+# Prüfen, ob Anfang und Ende zur Art der Animation passen
+# Aufruf:   anfang_ende_pruefen
+# Ergebnis: WARNUNGEN (Liste kurzer Sätze, leer = in Ordnung)
+anfang_ende_pruefen() {
+    local letztes=$(( ${#F_MS[@]} - 1 ))
+    WARNUNGEN=()
+    ruhe_finden 0
+    case $A_ART in
+        entrance)
+            (( RUHE_SPALTE != -2 )) && WARNUNGEN+=("Anfang ist nicht leer, ein Auftritt beginnt leer") ;;
+        *)
+            if (( RUHE_SPALTE == -1 || RUHE_SPALTE == -2 )); then
+                WARNUNGEN+=("Anfang ist nicht Ready")
+            elif (( RUHE_SPALTE != A_ANKER )); then
+                WARNUNGEN+=("Anfang: Ready steht in Spalte $RUHE_SPALTE, anchor ist $A_ANKER")
+            fi ;;
+    esac
+    case $A_ART in
+        exit)
+            ruhe_finden "$letztes"
+            (( RUHE_SPALTE != -2 )) && WARNUNGEN+=("Ende ist nicht leer, ein Abgang endet leer") ;;
+        switch)
+            ruhe_finden "$letztes" 1
+            (( RUHE_SPALTE < 0 )) && WARNUNGEN+=("Ende ist nicht das gespiegelte Ready der anderen Seite") ;;
+        *)
+            ruhe_finden "$letztes"
+            if (( RUHE_SPALTE == -1 || RUHE_SPALTE == -2 )); then
+                WARNUNGEN+=("Ende ist nicht Ready")
+            elif (( RUHE_SPALTE != A_ANKER )); then
+                WARNUNGEN+=("Ende: Ready steht in Spalte $RUHE_SPALTE statt $A_ANKER")
+            fi ;;
+    esac
+}
+
+# Ein Bild in vier Terminalzeilen mit Halbblöcken umwandeln, auf Wunsch
+# nur einen Ausschnitt der Spalten
+# Aufruf:   bild_bauen <index> [von] [bis]
 # Ergebnis: BILD_ZEILEN (4 Zeilen mit Farbcodes)
 bild_bauen() {
-    local n=$1 y x o u h zelle zeile cx cy fz text k
+    local n=$1 von=${2:-0} bis=${3:-$A_BREITE} y x o u h zelle zeile cx cy fz text k
     local -a reihe zellen
     read -ra reihe <<< "${F_ZEILEN[n]}"
     BILD_ZEILEN=()
@@ -193,7 +326,7 @@ bild_bauen() {
             fi
             zellen+=("$zelle")
         done
-        BILD_ZEILEN+=("$(printf '%s' "${zellen[@]}")")
+        BILD_ZEILEN+=("$(printf '%s' "${zellen[@]:von:bis-von}")")
         # Zeichen über dem Bild in dieser Terminalzeile
         if [ -n "${F_TEXT[n]}" ]; then
             while read -r cx cy fz text; do
@@ -204,7 +337,7 @@ bild_bauen() {
                     (( cx + k < A_BREITE )) || break
                     zellen[cx+k]="$RESET"$'\e[38;2;'"$((16#${h:0:2}));$((16#${h:2:2}));$((16#${h:4:2}))m${text:k:1}"
                 done
-                BILD_ZEILEN[y]="$(printf '%s' "${zellen[@]}")"
+                BILD_ZEILEN[y]="$(printf '%s' "${zellen[@]:von:bis-von}")"
             done <<< "${F_TEXT[n]}"
         fi
     done

@@ -3,9 +3,10 @@
 
 name    Stomp
 width   10
+anchor  0
 source  Bewegungsstudie Entwurf 01
 
-frame 1500
+frame 600
 0011111100
 0112222110
 1222222221
@@ -44,3 +45,4 @@ frame 150
 frame 130 = 3
 frame 120 = 4
 frame 150 = 3
+frame 900 = 1

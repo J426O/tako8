@@ -3,6 +3,7 @@
 
 name    Mitosis
 width   22
+anchor  0
 source  Mitosis Outbreak Entwurf 02
 
 frame 700

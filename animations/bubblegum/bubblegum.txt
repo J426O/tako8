@@ -3,9 +3,10 @@
 
 name    Bubblegum
 width   10
+anchor  0
 source  Augenstudie Entwurf 01
 
-frame 2100
+frame 900
 0011111100
 0112222110
 1222222221
@@ -144,3 +145,4 @@ frame 140 = 5
 frame 50 = 6
 frame 190 = 7
 frame 190 = 8
+frame 1200 = 1

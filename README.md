@@ -13,6 +13,7 @@ tako8/
 ├── RULES.md          Arbeitsregeln für KI-Assistenten (ChatGPT, Claude)
 ├── FORMAT.md         Aufbau einer Animationsdatei
 ├── catalog.txt       alle Animationen mit Status, eine Zeile je Animation
+├── packages.md       Arbeitsliste: kleine Päckchen, je eine Animation
 ├── changelog.txt     was sich wann geändert hat
 ├── animations/
 │   └── <name>/
@@ -28,6 +29,11 @@ tako8/
 
 Die `.txt` ist die einzige Quelle. Das GIF ist nur eine Vorschau und wird aus
 der `.txt` erzeugt; im Terminal läuft TAKO später genau so wie im GIF.
+
+TAKO steht links und schaut nach rechts, zum Inhalt, oder rechts und schaut
+nach links. Gezeichnet wird nur die linke Fassung, die rechte entsteht durch
+Spiegeln. Jede Animation beginnt und endet mit demselben Ruhebild Ready, so
+lassen sie sich aneinanderreihen. Einzelheiten stehen in FORMAT.md.
 
 ## Einmal einrichten
 
@@ -65,15 +71,19 @@ Animationen mit Nummer, rechts spielt die markierte auf der Bühne.
 | Nummer, Enter | zu dieser Animation springen                         |
 | Enter         | noch einmal abspielen                                |
 | O             | im Terminal geprüft an/aus, schreibt in catalog.txt und notes.md |
+| S             | TAKO links oder rechts, gespiegelt                   |
+| A             | Abstand zum Rand der Bühne, 0 bis 3                  |
 | L             | Schleife an/aus                                      |
 | Q             | beenden                                              |
 
-In der Liste heißt ▲ zu überarbeiten und ✔ im Terminal geprüft. Danach mit
+In der Liste heißt ▲ zu überarbeiten und ✔ im Terminal geprüft. Die Zeile
+„Anfang/Ende“ zeigt, ob die Animation mit Ready beginnt und endet. Danach mit
 `./tools/tako_save.sh "Durchsicht"` speichern.
 
 ## Eine Animation ändern
 
-1. Ordner der Animation an die KI geben: `<name>.txt`, `notes.md` und `RULES.md`.
+1. Das nächste Päckchen aus `packages.md` nehmen und an die KI geben:
+   `<name>.txt`, `notes.md`, `RULES.md` und `FORMAT.md`, dazu den Auftrag.
 2. Die geänderte `<name>.txt` zurück in den Ordner legen.
 3. `./tools/tako_render.sh <name>` – ansehen in kitty und als GIF.
 4. Passt es: in `catalog.txt` den Status setzen und
@@ -81,15 +91,16 @@ In der Liste heißt ▲ zu überarbeiten und ✔ im Terminal geprüft. Danach mi
 
 ## Stand am 2026-12-17
 
-- 73 Animationen, 66 freigegeben, 7 zu überarbeiten
-- alle aus den bisherigen Entwürfen Bild für Bild übertragen; im Terminal
-  geprüft ist noch keine, deshalb steht in `catalog.txt` überall `kitty offen`
-- Clone, Muscle Flex und Swim sind entfernt
+- 73 Animationen: 64 freigegeben, 7 zu überarbeiten, 2 Entwürfe
+- 49 beginnen und enden schon richtig; für die übrigen freigegebenen gibt es
+  Päckchen in `packages.md`
+- Sneak, Spread, Clone, Muscle Flex und Swim sind gestrichen
 - die alte Ablage mit Dropbox, Checkpoints und Projektgedächtnis bleibt als
   Archiv außerhalb dieses Repositorys
 
 ## Nächste Schritte
 
-1. Alle Animationen im Playground ansehen und mit O abnehmen.
-2. Die 7 offenen Animationen überarbeiten.
-3. TAKO in die Script-Sammlung einbauen, über ui.sh.
+1. Die Päckchen in `packages.md` abarbeiten, eines pro Runde.
+2. Die Fragen in Teil D von `packages.md` entscheiden.
+3. Die 7 Animationen mit Status `ueberarbeiten` angehen.
+4. TAKO in die Script-Sammlung einbauen, über ui.sh.

@@ -10,6 +10,8 @@ Animation pro Runde und gibst nur die geänderte Datei zurück.
 
 ## Was du bekommst
 
+Ein Päckchen aus `packages.md`, dazu:
+
 - `animations/<name>/<name>.txt` – Pixel und Ablauf, die einzige Quelle
 - `animations/<name>/notes.md` – Jangos Wünsche und bisherige Entscheidungen
 - `RULES.md` – diese Regeln
@@ -34,7 +36,8 @@ Animation pro Runde und gibst nur die geänderte Datei zurück.
 
 ## Format der .txt, kurz
 
-- Kopf: `name`, `width`, `source`; eigene Farben mit `color d #RRGGBB`
+- Kopf: `name`, `width`, `anchor`, `kind`, `source`; eigene Farben mit
+  `color d #RRGGBB`
 - jedes Bild: `frame <ms>`, darunter genau 8 Pixelzeilen, jede genau `width`
   Zeichen lang
 - `frame <ms> = <nr>` zeigt ein früheres Bild noch einmal
@@ -43,14 +46,20 @@ Animation pro Runde und gibst nur die geänderte Datei zurück.
   `5` Schwarz, `6` Orange, `7` Mint, `8` Blau, `9` Hellgrün, `a` Hellorange,
   `b` Grau, `c` Dunkelgrau
 - Dauer in Millisekunden, in Schritten von 10
+- `kind`: `normal`, `switch` (endet auf der anderen Seite), `exit` (endet
+  leer), `entrance` (beginnt leer)
 
 ## Gestaltung
 
 - Classic-Form, Palette und Pixelgröße erhalten
 - höchstens 4 Terminalzeilen, also 8 Pixelzeilen
-- Hauptblickrichtung rechts; Blickwechsel: äußeres Auge zuerst, 325 ms
-  versetzt, kurz nach außen; Schielen nur bewusst bei alberner oder
-  verwirrter Mimik
+- **nur die linke Fassung zeichnen**: TAKO steht links und schaut nach rechts,
+  zum Inhalt; TAKO rechts entsteht später durch Spiegeln, nie selbst zeichnen
+- **jede Animation beginnt und endet mit Ready** (siehe FORMAT.md), genau an
+  der Spalte `anchor`; Ausnahmen nur über `kind`
+- Pupillen immer Farbe `3`, nie `5`
+- Blickwechsel: äußeres Auge zuerst, 325 ms versetzt, kurz nach außen;
+  Schielen nur bewusst bei alberner oder verwirrter Mimik
 - Sonnenbrille immer nach Seriously, Entwurf 04, mit Auf- und Absetzen
 - Tintenwolken nach Nebula 09: Zusammenzucken, Tinte unten, kompakt nach
   oben bis zur Verdeckung, langsamer Strudel mit 0/1-Partikeln, am Ende leer

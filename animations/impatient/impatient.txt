@@ -3,6 +3,7 @@
 
 name    Impatient
 width   10
+anchor  0
 source  Bash-Fassung 0.3 aus dem Prüfstand
 
 frame 600

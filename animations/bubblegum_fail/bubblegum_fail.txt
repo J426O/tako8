@@ -3,9 +3,10 @@
 
 name    Bubblegum Fail
 width   10
+anchor  0
 source  Bubblegum Fail Brillenanimation Entwurf 02
 
-frame 2300
+frame 900
 0011111100
 0112222110
 1222222221
@@ -157,3 +158,4 @@ frame 1800 = 5
 frame 160 = 4
 frame 200 = 3
 frame 200 = 2
+frame 1400 = 1

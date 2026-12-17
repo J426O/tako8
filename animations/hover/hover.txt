@@ -3,6 +3,7 @@
 
 name    Hover
 width   10
+anchor  0
 source  Motion Lab 02
 
 frame 420

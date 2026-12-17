@@ -3,6 +3,7 @@
 
 name    Binary Crash
 width   11
+anchor  0
 source  Bash-Fassung 0.8 aus dem Prüfstand
 
 frame 900

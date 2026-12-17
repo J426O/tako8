@@ -3,9 +3,10 @@
 
 name    Bubblegum Lift
 width   10
+anchor  0
 source  Bubblegum Lift Entwurf 02
 
-frame 1500
+frame 600
 0011111100
 0112222110
 1222222221
@@ -174,3 +175,4 @@ frame 700
 frame 160 = 21
 frame 200 = 20
 frame 200 = 19
+frame 900 = 1

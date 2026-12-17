@@ -3,6 +3,7 @@
 
 name    Outbreak
 width   46
+anchor  0
 source  Mitosis Outbreak Entwurf 02
 
 frame 700

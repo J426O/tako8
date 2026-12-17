@@ -3,6 +3,7 @@
 
 name    Squeeze Through
 width   32
+anchor  0
 source  Motion Lab 51
 
 frame 140

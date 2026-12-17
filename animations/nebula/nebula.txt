@@ -1,0 +1,1433 @@
+# TAKO-8 – Animation "Nebula"
+# Aufbau der Datei: siehe FORMAT.md im Hauptordner
+
+name    Nebula
+width   15
+anchor  2
+kind    exit
+source  Nebula Entwurf 09
+
+color d #66616E
+color e #39404C
+color f #25313E
+color g #50525D
+color h #A1A0AD
+
+frame 880
+000011111100000
+000112222110000
+001222222221000
+001243224321000
+001222222221000
+000122222210000
+001121221211000
+001201201021000
+frame 80
+000011111100000
+000112222110000
+001222222221000
+001243224321000
+001222252221000
+000122222210000
+001121221211000
+001201201021000
+frame 80
+000011111100000
+000112222110000
+001222222221000
+001243224321000
+001222522221000
+000122222210000
+001121221211000
+001201201021000
+frame 80 = 2
+frame 80 = 3
+frame 80 = 1
+frame 240
+000011111100000
+000112222110000
+001222222221000
+001243224321000
+001222222221000
+000122222210000
+001121221211000
+001201de1021000
+frame 80
+000011111100000
+000112222110000
+001222222221000
+001243224321000
+001222222221000
+000122222210000
+001121221211000
+00120fdde021000
+frame 80
+000011111100000
+000112222110000
+001222222221000
+001243224321000
+001222222221000
+000122222210000
+00112fee1211000
+00120edde021000
+frame 80
+000011111100000
+000112222110000
+001222222221000
+001243224321000
+001222222221000
+000122222210000
+00112fgde211000
+00120gddg021000
+frame 80
+000011111100000
+000112222110000
+001222222221000
+001243224321000
+001222222221000
+00012fef2210000
+00112fdgfe11000
+00120gddg021000
+frame 80
+000011111100000
+000112222110000
+001222222221000
+001243224321000
+001222222221000
+00012gege210000
+0011eeddge11000
+0012fgdde021000
+frame 80
+000011111100000
+000112222110000
+001222222221000
+001243224321000
+00122eff2221000
+0001edgdfe10000
+0011fgddde11000
+0012egddef21000
+frame 80
+000011111100000
+000112222110000
+001222222221000
+00124f224321000
+0012fgege221000
+00012dddefe0000
+0011eddddgf1000
+0012egddge21000
+frame 80
+000011111100000
+000112222110000
+001222222221000
+0012fefff521000
+0012fdgdef21000
+000efgddgee0000
+001egdddggf1000
+0012egdgge21000
+text 4 1 h 0
+text 8 1 h 1
+text 9 2 h 0
+text 10 2 h 1
+text 3 3 h 0
+text 4 3 h 1
+text 5 3 h 0
+text 9 3 h 1
+frame 80
+000011111100000
+000112222110000
+0012e22ff221000
+001eegegge21000
+001eedddeff1000
+000eedddddef000
+001ggdddggef000
+0012egdgge21000
+text 7 1 h 0
+text 4 1 h 0
+text 8 1 h 1
+text 9 2 h 0
+text 10 2 h 1
+text 3 3 h 0
+text 11 3 h 0
+text 4 3 h 1
+text 5 3 h 0
+text 9 3 h 1
+frame 80
+000011111100000
+000112222110000
+001eeefeef21000
+001fgdedg5e1000
+001fedddeeee000
+000eedddddgf000
+00fgdddddge1000
+001fegdggee1000
+text 4 1 h 1
+text 8 1 h 0
+text 10 2 h 0
+text 3 2 h 1
+text 11 2 h 1
+text 9 3 h 0
+text 6 3 h 0
+frame 80
+000011111100000
+0001fe2ff110000
+00ffggegge21000
+001fgdgdgf2e000
+00efedddggee000
+00eegdddddgfe00
+00fggddddee1000
+001feggggee1000
+text 7 0 h 1
+text 4 1 h 1
+text 8 1 h 0
+text 9 1 h 1
+text 2 2 h 0
+text 10 2 h 0
+text 3 2 h 1
+text 11 2 h 1
+text 9 3 h 0
+text 6 3 h 0
+text 10 3 h 1
+frame 80
+0000f111f100000
+000feefeef10000
+00efdgedgee1000
+00efgdddefffe00
+00efgdddddgef00
+00eggdddddge000
+00eggddgdge1000
+001feggggee1000
+text 3 0 h 0
+text 7 0 h 1
+text 8 1 h 0
+text 9 1 h 1
+text 2 2 h 0
+text 3 2 h 1
+text 11 2 h 1
+text 4 3 h 0
+text 9 3 h 0
+text 6 3 h 0
+text 10 3 h 1
+frame 80
+000fee1ff100000
+00eeggeegee0000
+00eeddgdge2ef00
+00ffgdddgeeee00
+00fegddddddef00
+0fggdddddggef00
+00eggddgdgee000
+001feggegee1000
+text 3 0 h 1
+text 7 0 h 0
+text 4 0 h 0
+text 8 0 h 1
+text 9 1 h 0
+text 2 1 h 1
+text 10 1 h 1
+text 3 2 h 0
+text 11 2 h 0
+text 12 2 h 1
+text 10 3 h 0
+text 3 3 h 1
+text 7 3 h 0
+frame 80
+00efeeffef00000
+00fedgeggee0000
+00feddddgef1e00
+0effgdddgggee00
+0feegddddddgf00
+0eggdddddggef00
+0feggddgdgee000
+001feggegeee000
+text 3 0 h 1
+text 7 0 h 0
+text 9 1 h 0
+text 2 1 h 1
+text 10 1 h 1
+text 3 2 h 0
+text 11 2 h 0
+text 12 2 h 1
+text 1 3 h 1
+text 10 3 h 0
+text 3 3 h 1
+text 7 3 h 0
+frame 80
+00fegefeeee0000
+0efgdgedde1e000
+001eddddgefff00
+0efegdddddgee00
+0eegdddddddge00
+0eggdddddggef00
+0feggddgdgee000
+001feggegeee000
+text 3 0 h 0
+text 7 0 h 1
+text 4 0 h 1
+text 8 0 h 0
+text 1 0 h 1
+text 9 0 h 1
+text 10 1 h 0
+text 3 1 h 1
+text 11 1 h 1
+text 12 2 h 0
+text 1 2 h 0
+text 2 3 h 1
+text 10 3 h 1
+text 3 3 h 0
+text 7 3 h 1
+text 11 3 h 0
+text 4 3 h 1
+text 8 3 h 0
+frame 80
+0efggeeegee0000
+0efgdggddeefe00
+0eeeddddgeeee00
+0eeegddddddge00
+0eegdddddddge00
+0egddddddgggf00
+0feggddgdgee000
+00eeeggegeee000
+text 3 0 h 0
+text 7 0 h 1
+text 4 0 h 1
+text 8 0 h 0
+text 1 0 h 1
+text 9 0 h 1
+text 2 1 h 0
+text 10 1 h 0
+text 3 1 h 1
+text 12 2 h 0
+text 1 2 h 0
+text 2 3 h 1
+text 10 3 h 1
+text 3 3 h 0
+text 7 3 h 1
+text 11 3 h 0
+text 4 3 h 1
+text 8 3 h 0
+frame 80
+0efggeegggee000
+0efgdggddee0e00
+0eeeddddgeeee00
+0eeegddddddge00
+0eggdddddddge00
+0egddddgdggge00
+0feggddgdgee000
+00eeeggegeee000
+text 3 0 h 0
+text 7 0 h 1
+text 1 0 h 1
+text 9 0 h 1
+text 2 1 h 0
+text 10 1 h 0
+text 3 1 h 1
+text 12 2 h 0
+text 1 2 h 0
+text 2 3 h 1
+text 10 3 h 1
+text 3 3 h 0
+text 7 3 h 1
+text 11 3 h 0
+text 4 3 h 1
+text 8 3 h 0
+frame 80
+0efgdgegdgfe000
+0efgdddddee0f00
+0feeddddgeeee00
+0feedddddddge00
+0gggdddddddge00
+0egddddgdgege00
+0feggddgdgee000
+00eegggegeee000
+text 4 0 h 0
+text 8 0 h 1
+text 1 0 h 0
+text 5 0 h 1
+text 9 0 h 0
+text 2 0 h 1
+text 10 0 h 1
+text 3 1 h 0
+text 11 1 h 0
+text 12 1 h 1
+text 1 2 h 1
+text 2 2 h 0
+text 10 2 h 0
+text 3 3 h 1
+text 7 3 h 0
+text 11 3 h 1
+text 8 3 h 1
+text 5 3 h 1
+text 9 3 h 0
+frame 80
+0eegdgegdgee000
+0ffgdddddeeff00
+0feeddddggeee00
+0feedddddddde00
+0gggdddddddge00
+0egddddgdgege00
+0feggddgdgee000
+00eegggegeee000
+text 4 0 h 0
+text 8 0 h 1
+text 1 0 h 0
+text 9 0 h 0
+text 2 0 h 1
+text 10 0 h 1
+text 3 1 h 0
+text 11 1 h 0
+text 12 1 h 1
+text 1 2 h 1
+text 2 2 h 0
+text 10 2 h 0
+text 3 3 h 1
+text 7 3 h 0
+text 11 3 h 1
+text 8 3 h 1
+text 5 3 h 1
+text 9 3 h 0
+frame 240
+0eegdgegdgee000
+0ffgdddddeeff00
+0feeddddggeee00
+0feedddddddde00
+0gggdddddddge00
+0egddddgdgege00
+0feggddgdgeee00
+00eegggegeee000
+text 1 0 h 1
+text 5 0 h 0
+text 9 0 h 1
+text 2 0 h 0
+text 6 0 h 1
+text 10 0 h 0
+text 3 0 h 1
+text 11 0 h 1
+text 12 1 h 0
+text 1 1 h 0
+text 11 2 h 0
+text 12 3 h 1
+text 9 3 h 1
+text 6 3 h 1
+text 10 3 h 0
+frame 160
+0eegdgegdgee000
+0ffgdddddeeff00
+0feeddddggeee00
+0feedddddddde00
+0gggdddddddge00
+0egddddgdgege00
+0feggddgdgeee00
+00eegggegeee000
+text 2 0 h 1
+text 6 0 h 0
+text 10 0 h 1
+text 3 0 h 0
+text 11 0 h 0
+text 12 0 h 1
+text 1 1 h 1
+text 9 1 h 1
+text 2 1 h 0
+text 11 2 h 1
+text 12 2 h 0
+text 1 3 h 0
+text 2 3 h 1
+text 10 3 h 1
+text 3 3 h 0
+text 7 3 h 1
+text 11 3 h 0
+frame 240
+0eegdgegdgee000
+0ffgdddddeeff00
+0feeddddggeee00
+0feedddddddde00
+0gggdddddddge00
+0egddddgdgege00
+0feggddgdgeee00
+00eegggegeee000
+text 3 0 h 1
+text 7 0 h 0
+text 11 0 h 1
+text 1 0 h 0
+text 9 0 h 0
+text 2 1 h 1
+text 10 1 h 1
+text 3 1 h 0
+text 12 2 h 1
+text 1 2 h 1
+text 2 3 h 0
+text 10 3 h 0
+text 3 3 h 1
+text 7 3 h 0
+text 11 3 h 1
+text 4 3 h 0
+frame 80
+0eegdgegdgee000
+0ffgdddddefff00
+0ffeddddggeee00
+0ffedddddddde00
+0gggdddddddge00
+0egddddgdgege00
+0feggddgdgeee00
+00fegggegeee000
+text 4 0 h 1
+text 8 0 h 0
+text 1 0 h 1
+text 9 0 h 1
+text 2 0 h 0
+text 10 0 h 0
+text 3 1 h 1
+text 11 1 h 1
+text 12 1 h 0
+text 1 2 h 0
+text 2 2 h 1
+text 10 2 h 1
+text 3 3 h 0
+text 7 3 h 1
+text 11 3 h 0
+text 8 3 h 0
+text 5 3 h 0
+text 9 3 h 1
+frame 80
+0efgdgegdgee000
+0efgdddddef0f00
+0ffeddddgeeef00
+0eeedddddddge00
+0gggdddddddge00
+0eggdddddggge00
+00feddggdgee000
+00fegggegeee000
+text 4 0 h 1
+text 8 0 h 0
+text 1 0 h 1
+text 9 0 h 1
+text 2 0 h 0
+text 10 0 h 0
+text 3 1 h 1
+text 11 1 h 1
+text 12 1 h 0
+text 1 2 h 0
+text 2 2 h 1
+text 10 2 h 1
+text 3 3 h 0
+text 7 3 h 1
+text 11 3 h 0
+text 8 3 h 0
+text 5 3 h 0
+text 9 3 h 1
+frame 80
+0e0edgegggee000
+0e0eddgddgf0f00
+0efegdddgefff00
+0eeedddddddge00
+0gggdddddddge00
+0eggdddddggge00
+00feddggdgee000
+00feggeegeee000
+text 1 0 h 0
+text 5 0 h 1
+text 9 0 h 0
+text 6 0 h 0
+text 10 0 h 1
+text 3 0 h 0
+text 4 1 h 1
+text 12 1 h 1
+text 1 1 h 1
+text 2 2 h 0
+text 3 2 h 1
+text 11 2 h 1
+text 9 3 h 0
+text 2 3 h 1
+text 6 3 h 0
+text 10 3 h 1
+frame 80
+000eggeeggee000
+0e0fgdgddge0f00
+0efegdddgeff000
+0eegddddddgef00
+0ggggddddddge00
+0fegdddddgggf00
+00fegdggdgee000
+00feggeegee0000
+text 5 0 h 1
+text 9 0 h 0
+text 6 0 h 0
+text 10 0 h 1
+text 3 0 h 0
+text 4 1 h 1
+text 1 1 h 1
+text 2 2 h 0
+text 3 2 h 1
+text 11 2 h 1
+text 5 3 h 1
+text 9 3 h 0
+text 2 3 h 1
+text 10 3 h 1
+frame 80
+000fgdgeggee000
+0e0fgdggdge0e00
+0effgddddef0000
+0gggddddddgef00
+0egggddddddge00
+0fegdddddgggf00
+00feggeddeee000
+00fegeeeeee0000
+text 5 0 h 1
+text 9 0 h 0
+text 10 0 h 1
+text 3 0 h 0
+text 4 1 h 1
+text 1 1 h 1
+text 2 2 h 0
+text 3 2 h 1
+text 11 2 h 1
+text 5 3 h 1
+text 9 3 h 0
+text 2 3 h 1
+text 10 3 h 1
+text 14 2 h 0
+frame 80
+0000edgeegeff00
+0e00gddgdge0e00
+0effgddddef0000
+0gggdddddgef000
+0egggddddddgf00
+00egddgdggdgf00
+00feggedgeee000
+00feeeeeeee0000
+text 6 0 h 1
+text 10 0 h 0
+text 7 0 h 0
+text 11 0 h 1
+text 4 0 h 0
+text 12 0 h 0
+text 1 1 h 0
+text 9 1 h 0
+text 2 1 h 1
+text 10 1 h 1
+text 3 2 h 0
+text 11 2 h 0
+text 12 2 h 1
+text 9 3 h 1
+text 2 3 h 0
+text 6 3 h 1
+text 10 3 h 0
+text 3 3 h 1
+text 7 3 h 0
+text 13 3 h 0
+frame 80
+0000edgeeeeff00
+0e00eddggge0e00
+0eefggdddef0000
+0egggdgddgef000
+0fgggddddddef00
+00egddgdggdgf00
+00feggedgege000
+00eeeeeeeee0000
+text 6 0 h 1
+text 10 0 h 0
+text 7 0 h 0
+text 11 0 h 1
+text 4 0 h 0
+text 8 0 h 1
+text 12 0 h 0
+text 1 1 h 0
+text 9 1 h 0
+text 2 1 h 1
+text 10 1 h 1
+text 3 2 h 0
+text 11 2 h 0
+text 12 2 h 1
+text 9 3 h 1
+text 2 3 h 0
+text 6 3 h 1
+text 10 3 h 0
+text 3 3 h 1
+text 7 3 h 0
+text 13 3 h 0
+frame 80
+0000fggeeeeff00
+0e00eddggggee00
+0eeeggdddgf0000
+0egggdgddgf0000
+0feggddddddef00
+00egddgdggdef00
+00fegegdeege000
+00eeeeeeeee0000
+text 7 0 h 1
+text 4 0 h 1
+text 8 0 h 0
+text 12 0 h 1
+text 1 0 h 1
+text 9 0 h 1
+text 2 1 h 0
+text 10 1 h 0
+text 3 1 h 1
+text 4 2 h 0
+text 12 2 h 0
+text 2 3 h 1
+text 6 3 h 0
+text 10 3 h 1
+text 3 3 h 0
+text 7 3 h 1
+text 8 3 h 0
+text 13 3 h 0
+frame 80
+00f00gdeeeeff00
+0ef0fgdggggee00
+0eeeggdddge0000
+0egegdgddef0000
+0feggdddddgf000
+00egddgdeddef00
+00fegegdeege000
+00eee0eeeee0000
+text 7 0 h 1
+text 8 0 h 0
+text 12 0 h 1
+text 1 0 h 1
+text 5 0 h 0
+text 9 0 h 1
+text 2 1 h 0
+text 10 1 h 0
+text 3 1 h 1
+text 4 2 h 0
+text 2 3 h 1
+text 6 3 h 0
+text 10 3 h 1
+text 3 3 h 0
+text 7 3 h 1
+text 8 3 h 0
+text 13 3 h 0
+text 0 2 h 1
+frame 80
+0ef00edgeffff00
+0eeffgdgegeee00
+0eeegdgddge0000
+0feegdgddef0000
+0feggdddddgf000
+00egdggdedde000
+00eeeegdeege000
+000000eeeee0000
+text 7 0 h 1
+text 8 0 h 0
+text 12 0 h 1
+text 1 0 h 1
+text 5 0 h 0
+text 9 0 h 1
+text 2 1 h 0
+text 10 1 h 0
+text 3 1 h 1
+text 4 2 h 0
+text 2 3 h 1
+text 6 3 h 0
+text 10 3 h 1
+text 7 3 h 1
+text 8 3 h 0
+text 12 3 h 0
+text 1 2 h 1
+frame 80
+0ef00eggeffff00
+0eeffgdgeeeee00
+0eeeedgddge0f00
+0feegddddef0000
+0feggddddde0000
+00egdggdedgf000
+00eeeeggeggf000
+000000eefee0000
+text 8 0 h 1
+text 1 0 h 0
+text 5 0 h 1
+text 9 0 h 0
+text 2 0 h 1
+text 10 0 h 1
+text 3 1 h 0
+text 1 2 h 1
+text 2 2 h 0
+text 3 3 h 1
+text 11 3 h 1
+text 8 3 h 1
+text 9 3 h 0
+text 12 3 h 0
+text 1 2 h 1
+frame 80
+0ff00fggeffe000
+0feffgggeeeff00
+0feeedgddgeef00
+0eeeeddddef0000
+0fegdddddge0000
+00eggggdgdgf000
+00feeedgfggf000
+000000effee0000
+text 8 0 h 1
+text 1 0 h 0
+text 5 0 h 1
+text 9 0 h 0
+text 2 0 h 1
+text 10 0 h 1
+text 3 1 h 0
+text 11 1 h 0
+text 4 1 h 1
+text 1 2 h 1
+text 2 2 h 0
+text 3 3 h 1
+text 7 3 h 0
+text 11 3 h 1
+text 8 3 h 1
+text 9 3 h 0
+text 11 3 h 0
+text 1 2 h 1
+frame 80
+0fe000ggeffe000
+0eeffeggeeeff00
+0eeeedgdggeef00
+0feeeddddgf0000
+00egddgddgf0000
+00eggeddgdg0000
+000eeedeeggf000
+000000efeee0000
+text 2 0 h 0
+text 6 0 h 1
+text 10 0 h 0
+text 3 0 h 1
+text 11 0 h 1
+text 4 1 h 0
+text 8 1 h 1
+text 12 1 h 0
+text 1 1 h 0
+text 2 2 h 1
+text 10 2 h 1
+text 4 3 h 1
+text 8 3 h 0
+text 9 3 h 1
+text 6 3 h 1
+text 11 3 h 0
+text 1 1 h 1
+text 11 0 h 0
+frame 80
+0fe000ggefff000
+0eeffeggefffe00
+0eeeedggggeef00
+0feeegdddge0000
+00egddgdggf0000
+00eeeedggde0000
+000feggeege0000
+000000ffeef0000
+text 2 0 h 0
+text 6 0 h 1
+text 10 0 h 0
+text 3 0 h 1
+text 11 0 h 1
+text 4 1 h 0
+text 8 1 h 1
+text 12 1 h 0
+text 1 1 h 0
+text 2 2 h 1
+text 10 2 h 1
+text 3 2 h 0
+text 4 3 h 1
+text 8 3 h 0
+text 9 3 h 1
+text 6 3 h 1
+text 11 3 h 0
+text 1 1 h 1
+text 11 0 h 0
+frame 80
+00e000eggeef000
+0feefeggefffe00
+0eeeedggggeff00
+0feeegdddge0000
+00eggdgdgef0000
+00eeeedggde0000
+0000eggfege0000
+000000ffegf0000
+text 2 0 h 0
+text 6 0 h 1
+text 10 0 h 0
+text 3 0 h 1
+text 11 0 h 1
+text 4 1 h 0
+text 8 1 h 1
+text 12 1 h 0
+text 1 1 h 0
+text 2 2 h 1
+text 6 2 h 0
+text 10 2 h 1
+text 3 2 h 0
+text 4 3 h 1
+text 8 3 h 0
+text 9 3 h 1
+text 6 3 h 1
+text 10 3 h 0
+text 1 1 h 1
+text 11 0 h 0
+frame 80
+00e000eggee0000
+0feefeggefffe00
+0ffeedgggeeff00
+0feeegdddge0000
+00eggdedgef0000
+00eeeedgggf0000
+0000eggfege0000
+00000fffeef0000
+text 2 0 h 1
+text 7 0 h 1
+text 4 0 h 1
+text 8 0 h 0
+text 12 0 h 1
+text 1 1 h 1
+text 9 1 h 1
+text 2 1 h 0
+text 10 1 h 0
+text 3 2 h 1
+text 4 2 h 0
+text 5 3 h 1
+text 9 3 h 0
+text 6 3 h 0
+text 10 3 h 1
+text 7 3 h 1
+text 10 3 h 0
+text 1 1 h 1
+text 11 0 h 0
+frame 80
+00e000fggef0000
+00e0feggeffee00
+0ff0eggggef0e00
+0ffeegdddge0000
+00eeggedgef0000
+00feeedgggf0000
+0000egefggf0000
+000000ffeef0000
+text 7 0 h 1
+text 4 0 h 1
+text 8 0 h 0
+text 12 0 h 1
+text 1 1 h 1
+text 9 1 h 1
+text 2 1 h 0
+text 10 1 h 0
+text 3 2 h 1
+text 4 2 h 0
+text 8 2 h 1
+text 5 3 h 1
+text 9 3 h 0
+text 6 3 h 0
+text 10 3 h 1
+text 7 3 h 1
+text 10 3 h 0
+text 1 1 h 1
+text 11 0 h 0
+text 4 3 h 1
+frame 80
+00e0000egef0000
+00e0feggeffe000
+0ff0eggeee00e00
+0ffeegdddge0000
+00eeggedgef0000
+000eegdegef0000
+0000egefggf0000
+00000000ee00000
+text 3 0 h 1
+text 8 0 h 1
+text 5 0 h 1
+text 9 0 h 0
+text 2 1 h 1
+text 6 1 h 0
+text 3 1 h 0
+text 4 2 h 1
+text 8 2 h 0
+text 5 2 h 0
+text 9 2 h 1
+text 6 3 h 1
+text 10 3 h 0
+text 8 3 h 1
+text 9 3 h 0
+text 1 1 h 1
+text 11 1 h 0
+text 4 3 h 1
+frame 80
+00e0000egee0000
+00e0feggeffe000
+0ff0fggeef00e00
+00feggdddge0000
+00eeeeedeee0000
+000eegdegef0000
+0000egefge00000
+0000000fge00000
+text 3 0 h 1
+text 8 0 h 1
+text 5 0 h 1
+text 9 0 h 0
+text 2 1 h 1
+text 6 1 h 0
+text 3 1 h 0
+text 4 2 h 1
+text 8 2 h 0
+text 9 2 h 1
+text 6 3 h 1
+text 7 3 h 0
+text 8 3 h 1
+text 9 3 h 0
+text 2 1 h 1
+text 11 1 h 0
+text 4 3 h 1
+frame 80
+0000000eeee0000
+00e00egeeefe000
+0ff0fgdeef00e00
+00feggdddge0f00
+00eeeeggeee0000
+000fegdegef0000
+0000eeffge00000
+0000000fgf00000
+text 3 0 h 1
+text 8 0 h 1
+text 5 0 h 1
+text 9 0 h 0
+text 2 1 h 1
+text 3 1 h 0
+text 4 2 h 1
+text 8 2 h 0
+text 9 2 h 1
+text 6 3 h 1
+text 7 3 h 0
+text 4 3 h 0
+text 8 3 h 1
+text 8 3 h 0
+text 2 0 h 1
+text 11 1 h 0
+text 3 3 h 1
+frame 80
+000f000feee0000
+00e00eeeeefe000
+0ff00edeef00000
+00feegdddg00f00
+00feffggege0000
+000feddgef00000
+0000feffge00000
+0000000eef00000
+text 9 0 h 1
+text 2 0 h 0
+text 6 0 h 1
+text 10 0 h 0
+text 7 1 h 0
+text 4 1 h 0
+text 12 1 h 0
+text 5 2 h 1
+text 7 3 h 1
+text 8 3 h 0
+text 5 3 h 0
+text 2 0 h 1
+text 11 1 h 0
+text 3 3 h 1
+text 6 0 h 0
+frame 80
+0000000feee0000
+00e00feeeeee000
+00ff0edfef0f000
+00feeddddg00000
+00ffffggege0000
+000fgdggef00000
+0000fffegf00000
+0000000eef00000
+text 9 0 h 1
+text 2 0 h 0
+text 6 0 h 1
+text 10 0 h 0
+text 3 1 h 1
+text 7 1 h 0
+text 11 1 h 1
+text 4 1 h 0
+text 5 2 h 1
+text 7 3 h 1
+text 8 3 h 0
+text 2 0 h 1
+text 11 1 h 0
+text 3 3 h 1
+text 6 0 h 0
+frame 80
+0000000feef0000
+00e00feeeeee000
+00ff0edfef0f000
+00ffedgdde00000
+00ffffggege0000
+000fgdggef00000
+0000fffeef00000
+0000000eef00000
+text 10 0 h 1
+text 7 0 h 1
+text 11 0 h 0
+text 8 1 h 0
+text 9 1 h 1
+text 2 2 h 0
+text 10 2 h 0
+text 3 2 h 1
+text 7 2 h 0
+text 4 3 h 0
+text 8 3 h 1
+text 9 3 h 0
+text 6 3 h 0
+text 3 0 h 1
+text 11 1 h 0
+text 3 3 h 1
+text 6 0 h 0
+frame 80
+0000000ffff0000
+00e00feeeeee000
+00ff0egeff0f000
+00ffedgdde00000
+000fffgggge0000
+000fgdggef00000
+00000f0eef00000
+0000000eef00000
+text 10 0 h 1
+text 7 0 h 1
+text 11 0 h 0
+text 8 1 h 0
+text 9 1 h 1
+text 10 2 h 0
+text 3 2 h 1
+text 7 2 h 0
+text 8 3 h 1
+text 9 3 h 0
+text 6 3 h 0
+text 11 1 h 0
+text 3 3 h 1
+text 7 0 h 0
+frame 80
+0000000fff00000
+00e00feeeeee000
+00ff0egeff0f000
+00fffggdde00000
+000fffgggg00000
+0000gdgefe00000
+0000000efe00000
+0000000ef000000
+text 7 0 h 1
+text 11 0 h 0
+text 8 1 h 0
+text 5 1 h 0
+text 9 1 h 1
+text 7 2 h 0
+text 8 3 h 1
+text 6 3 h 0
+text 11 2 h 0
+text 2 3 h 1
+text 7 0 h 0
+text 8 3 h 1
+frame 80
+000000000000000
+00ef00eeeeee000
+00ff0egeff0f000
+00effgggge00000
+000effgggg00000
+0000ggeefe00000
+0000000efe00000
+0000000ef000000
+text 8 0 h 1
+text 5 1 h 1
+text 9 1 h 0
+text 2 1 h 1
+text 3 2 h 0
+text 7 2 h 1
+text 4 2 h 1
+text 8 2 h 0
+text 9 3 h 1
+text 7 3 h 0
+text 2 3 h 1
+text 7 0 h 0
+text 8 3 h 1
+frame 80
+000000000000000
+00ef00eeeeee000
+00ef0egeff0f000
+000ffggggf00000
+000eeegegg00000
+0000egeefe00000
+0000000efe00000
+0000000fe000000
+text 8 0 h 1
+text 5 1 h 1
+text 9 1 h 0
+text 3 2 h 0
+text 7 2 h 1
+text 4 2 h 1
+text 8 2 h 0
+text 9 3 h 1
+text 7 3 h 0
+text 2 3 h 1
+text 7 0 h 0
+text 8 3 h 1
+frame 80
+000000000000000
+00ef00eeeee0000
+00ef0eee000e000
+000f0egegf00000
+000eeegegg00000
+0000eeeefe00000
+00000000fe00000
+0000000fe000000
+text 9 0 h 1
+text 2 1 h 0
+text 6 1 h 1
+text 3 1 h 1
+text 7 1 h 0
+text 4 2 h 0
+text 8 2 h 1
+text 5 2 h 1
+text 9 2 h 0
+text 7 3 h 1
+text 2 2 h 1
+text 8 0 h 0
+text 8 3 h 1
+frame 80
+000000000000000
+000f00fefee0000
+000f0eee000e000
+000f0edegf00000
+000eeegege00000
+0000eee0fe00000
+00000000ff00000
+0000000f0000000
+text 9 0 h 1
+text 6 1 h 1
+text 3 1 h 1
+text 7 1 h 0
+text 4 2 h 0
+text 8 2 h 1
+text 5 2 h 1
+text 9 2 h 0
+text 7 3 h 1
+text 8 0 h 0
+text 7 3 h 1
+frame 80
+000000000000000
+000f00fefe00000
+000f0eee000e000
+000e0fdeef00000
+000eeggege00000
+0000fee0fe00000
+00000000ff00000
+0000000f0000000
+text 9 0 h 1
+text 6 1 h 1
+text 3 1 h 1
+text 7 1 h 0
+text 4 2 h 0
+text 8 2 h 1
+text 5 2 h 1
+text 9 2 h 0
+text 7 3 h 1
+text 8 0 h 0
+text 7 3 h 1
+frame 80
+000000000000000
+000f00fffe00000
+000f0eee000e000
+000e0fdeef00000
+000egggege00000
+0000ffe0fe00000
+00000000ff00000
+0000000e0000000
+text 6 0 h 0
+text 3 1 h 0
+text 7 1 h 1
+text 11 1 h 0
+text 8 1 h 0
+text 5 2 h 0
+text 9 2 h 1
+text 6 2 h 1
+text 7 3 h 1
+frame 80
+000000000000000
+000000fff000000
+00000eee0000000
+000e00dee000000
+000fgggege00000
+0000ffe0ee00000
+00000000ff00000
+000000000000000
+text 6 0 h 0
+text 7 1 h 1
+text 8 1 h 0
+text 5 2 h 0
+text 9 2 h 1
+text 6 2 h 1
+frame 80
+000000000000000
+0000000ff000000
+00000eee0000000
+000e00def000000
+000feggegf00000
+00000fe0ee00000
+00000000ff00000
+000000000000000
+text 7 0 h 0
+text 6 2 h 0
+text 8 3 h 0
+frame 80
+000000000000000
+0000000ff000000
+00000fee0000000
+000e00def000000
+000feggfgf00000
+00000fe0ef00000
+00000000f000000
+000000000000000
+text 7 0 h 0
+text 6 2 h 0
+text 8 3 h 0
+frame 80
+000000000000000
+0000000ff000000
+000000gf0000000
+000e00def000000
+000feegfgf00000
+00000fe0ef00000
+00000000f000000
+000000000000000
+text 7 0 h 0
+text 6 2 h 0
+text 8 3 h 0
+frame 80
+000000000000000
+0000000ff000000
+000000gf0000000
+000e00ge0000000
+0000eeefg000000
+00000fe0e000000
+00000000f000000
+000000000000000
+text 8 0 h 0
+text 6 1 h 1
+text 7 2 h 0
+text 8 2 h 1
+frame 80
+000000000000000
+0000000fe000000
+000000gf0000000
+000000ge0000000
+0000feefg000000
+00000f00e000000
+00000000e000000
+000000000000000
+text 8 0 h 0
+text 6 1 h 1
+text 7 2 h 0
+text 8 2 h 1
+frame 80
+000000000000000
+0000000fe000000
+000000gf0000000
+000000ge0000000
+0000feefe000000
+00000f00e000000
+00000000e000000
+000000000000000
+text 6 1 h 0
+text 7 1 h 1
+text 4 2 h 1
+text 8 2 h 0
+text 5 2 h 0
+frame 160
+000000000000000
+000000000000000
+000000ef0000000
+0000f0ee0000000
+0000efefe000000
+00000000e000000
+000000000000000
+000000000000000
+text 6 1 h 0
+text 7 1 h 1
+text 4 2 h 1
+text 8 2 h 0
+frame 80
+000000000000000
+000000000000000
+000000ef0000000
+000000ee0000000
+00000feff000000
+00000000e000000
+000000000000000
+000000000000000
+text 7 1 h 0
+text 5 2 h 1
+frame 80
+000000000000000
+000000000000000
+000000ff0000000
+000000ff0000000
+00000feef000000
+00000000e000000
+000000000000000
+000000000000000
+text 7 1 h 0
+text 5 2 h 1
+frame 80
+000000000000000
+000000000000000
+000000ff0000000
+000000ff0000000
+00000feef000000
+00000000e000000
+000000000000000
+000000000000000
+text 6 2 h 1
+frame 80
+000000000000000
+000000000000000
+0000000f0000000
+000000f00000000
+00000feef000000
+000000000000000
+000000000000000
+000000000000000
+text 6 2 h 1
+frame 80
+000000000000000
+000000000000000
+0000000e0000000
+000000f00000000
+00000feef000000
+000000000000000
+000000000000000
+000000000000000
+text 6 2 h 1
+frame 80
+000000000000000
+000000000000000
+0000000e0000000
+000000f00000000
+00000fee0000000
+000000000000000
+000000000000000
+000000000000000
+text 6 1 h 0
+text 7 2 h 1
+frame 80
+000000000000000
+000000000000000
+000000000000000
+000000f00000000
+00000eee0000000
+000000000000000
+000000000000000
+000000000000000
+text 6 1 h 0
+text 7 2 h 1
+frame 80
+000000000000000
+000000000000000
+000000000000000
+000000f00000000
+000000ee0000000
+000000000000000
+000000000000000
+000000000000000
+frame 80
+000000000000000
+000000000000000
+000000000000000
+000000000000000
+000000ef0000000
+000000000000000
+000000000000000
+000000000000000

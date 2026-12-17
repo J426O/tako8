@@ -3,9 +3,10 @@
 
 name    Rock On
 width   10
+anchor  0
 source  Rock On Brillenanimation Entwurf 01
 
-frame 1900
+frame 700
 0011111100
 0112222110
 1222222221
@@ -149,3 +150,4 @@ frame 500
 frame 160 = 7
 frame 200 = 6
 frame 200 = 5
+frame 1200 = 1

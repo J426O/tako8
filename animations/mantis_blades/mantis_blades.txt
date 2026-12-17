@@ -3,9 +3,10 @@
 
 name    Mantis Blades
 width   16
+anchor  3
 source  Motion Lab 10
 
-frame 800
+frame 410
 0000011111100000
 0000112222110000
 0001222222221000
@@ -74,3 +75,4 @@ frame 200 = 6
 frame 200 = 7
 frame 400 = 3
 frame 400 = 2
+frame 390 = 1

@@ -3,6 +3,7 @@
 
 name    Portal
 width   60
+anchor  0
 source  Motion Lab 36
 
 color d #FFFFFF

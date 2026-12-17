@@ -3,6 +3,7 @@
 
 name    Bad Encounter
 width   24
+anchor  1
 source  Bad Encounter Entwurf 01
 
 frame 1000

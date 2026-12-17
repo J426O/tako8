@@ -3,9 +3,10 @@
 
 name    Dark Ink
 width   10
+anchor  0
 source  Original Two Face
 
-frame 2900
+frame 1110
 0011111100
 0112222110
 1222222221
@@ -77,3 +78,4 @@ frame 1200
 0000000000
 0000000000
 0000000000
+frame 1790 = 1

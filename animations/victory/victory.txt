@@ -3,9 +3,10 @@
 
 name    Victory
 width   10
+anchor  0
 source  Celebration Vergleich 05
 
-frame 3680
+frame 720
 0011111100
 0112222110
 1222222221
@@ -105,3 +106,4 @@ frame 1300
 0122222210
 1121221211
 1201201021
+frame 2960 = 1

@@ -3,9 +3,10 @@
 
 name    Working
 width   10
+anchor  0
 source  Bewegungsstudie Entwurf 01
 
-frame 1190
+frame 400
 0011111100
 0112222110
 1222222221
@@ -65,3 +66,4 @@ frame 130 = 3
 frame 130 = 4
 frame 130 = 5
 frame 130 = 6
+frame 790 = 1

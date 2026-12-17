@@ -3,9 +3,10 @@
 
 name    Yawn
 width   10
+anchor  0
 source  Augenstudie Entwurf 01
 
-frame 2300
+frame 900
 0011111100
 0112222110
 1222222221
@@ -97,3 +98,4 @@ frame 1800
 1222222221
 1121221211
 1201201021
+frame 1400 = 1

@@ -3,11 +3,12 @@
 
 name    Camouflage
 width   10
+anchor  0
 source  Bewegungsstudie Entwurf 01
 
 color d #B6B6B6
 
-frame 3000
+frame 1200
 0011111100
 0112222110
 1222222221
@@ -54,3 +55,4 @@ cc0c00c0cc
 c00c00c00c
 frame 1300 = 3
 frame 400 = 2
+frame 1800 = 1

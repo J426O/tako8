@@ -3,9 +3,10 @@
 
 name    Crazy Itch
 width   10
+anchor  0
 source  Crazy Itch Entwurf 02
 
-frame 1600
+frame 700
 0011111100
 0112222110
 1222222221
@@ -95,3 +96,4 @@ frame 1800
 frame 160 = 14
 frame 200 = 13
 frame 200 = 12
+frame 900 = 1

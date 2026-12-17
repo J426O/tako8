@@ -3,9 +3,10 @@
 
 name    Braindance
 width   14
+anchor  2
 source  Motion Lab 28
 
-frame 1120
+frame 570
 00001111110000
 00011222211000
 00122222222100
@@ -294,3 +295,4 @@ frame 140
 10112122121101
 00120120102100
 frame 560 = 3
+frame 550 = 1

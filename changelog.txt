@@ -12,6 +12,20 @@ zusätzlich in der notes.md der Animation.
 Projekt
 -------
 
+Änderungen am 2026-12-17, dritter Stand:
+  - neue Grundsätze: nur die linke Fassung wird gezeichnet, TAKO rechts
+    entsteht durch Spiegeln; ein Ruhebild Ready, mit dem jede Animation
+    beginnt und endet; neue Kopfzeilen anchor, kind und mirror
+  - Schnitt der Schleife bei 33 Animationen nachgebessert, sie beginnen
+    und enden wieder mit dem Ruhebild in voller Dauer
+  - schwarze Pupillen bei 10 Animationen auf Pupillenfarbe 3 umgestellt
+  - 23 geänderte Animationen wieder auf kitty offen gesetzt
+  - Sneak und Spread gestrichen, doppelt zu Walk Backlook und Full Spread
+  - Mitosis und Outbreak auf entwurf gesetzt, sie waren nie freigegeben
+  - Nebula 09 und Beacon XL aus dem alten Archiv aufgenommen, beide
+    freigegeben; Nebula und Swim Right sind Abgänge, kind exit
+  - packages.md neu: Arbeitsliste mit 18 Päckchen
+
 Änderungen am 2026-12-17, zweiter Stand:
   - neuer Playground zum Durchsehen und Abnehmen aller Animationen
   - Lesen und Bauen der Bilder in tools/tako_common.sh, gemeinsam für
@@ -34,6 +48,12 @@ Projekt
 tako_playground.sh
 ------------------
 
+Änderungen in 1.1:
+  - neu: S zeigt TAKO rechts, gespiegelt mit Blick nach links; A ändert
+    den Abstand zum Rand der Bühne von 0 bis 3
+  - neu: Zeile "Anfang/Ende" zeigt, ob die Animation so beginnt und
+    endet, wie es ihre Art verlangt; Zeile "Größe" nennt die Art
+
 Änderungen in 1.0:
   - erste Version: Liste aller Animationen mit Bühne, Abspielen beim
     Markieren, Schleife, Sprung per Nummer, Abnahme im Terminal mit O
@@ -41,6 +61,11 @@ tako_playground.sh
 
 tako_render.sh
 --------------
+
+Änderungen in 1.2:
+  - neu: --rechts spielt die Animation gespiegelt ab, für TAKO rechts
+  - --pruefen zeigt zusätzlich Hinweise, wenn eine Animation nicht so
+    beginnt oder endet, wie es ihre Art verlangt
 
 Änderungen in 1.1:
   - aufgeräumt, keine sichtbare Änderung: Lesen der Animationsdatei und
@@ -64,6 +89,10 @@ tako_save.sh
 
 tako_common.sh
 --------------
+
+Änderungen in 1.1:
+  - neu: anchor, kind und mirror in der Animationsdatei, Spiegeln für
+    TAKO rechts, Prüfen von Anfang und Ende, Bild als Ausschnitt bauen
 
 Änderungen in 1.0:
   - erste Version: aus tako_render.sh 1.0 herausgelöst

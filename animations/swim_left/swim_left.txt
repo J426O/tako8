@@ -3,6 +3,7 @@
 
 name    Swim Left
 width   60
+anchor  50
 source  Motion Lab 09
 
 frame 420

@@ -3,6 +3,7 @@
 
 name    Walk
 width   60
+anchor  0
 source  Motion Lab 02
 
 frame 140

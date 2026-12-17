@@ -3,6 +3,7 @@
 
 name    Turbo Escape Left – Ink
 width   13
+anchor  3
 source  Bash-Fassung 0.10 aus dem Prüfstand
 
 frame 900

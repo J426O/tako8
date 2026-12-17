@@ -3,9 +3,10 @@
 
 name    Reboot UP
 width   10
+anchor  0
 source  Reboot UP Entwurf 01
 
-frame 2800
+frame 1010
 0011111100
 0112222110
 1222222221
@@ -132,3 +133,4 @@ frame 200
 0122222210
 1121221211
 1201201021
+frame 1790 = 1
