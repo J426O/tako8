@@ -3,13 +3,19 @@ changelog.txt – Änderungen am Projekt TAKO-8
 
 Autoren:  J426O, Claude (Anthropic) Opus 5.5
 
-Alle Änderungen am Projekt, an tako_render.sh und an tako_save.sh, je
+Alle Änderungen am Projekt, an tako_playground.sh, tako_render.sh,
+tako_save.sh und tako_common.sh, je
 Abschnitt das Neueste oben. Änderungen an einzelnen Animationen stehen
 zusätzlich in der notes.md der Animation.
 
 
 Projekt
 -------
+
+Änderungen am 2026-12-17, zweiter Stand:
+  - neuer Playground zum Durchsehen und Abnehmen aller Animationen
+  - Lesen und Bauen der Bilder in tools/tako_common.sh, gemeinsam für
+    Playground und tako_render.sh
 
 Änderungen am 2026-12-17:
   - Umzug aus der alten Ablage mit Dropbox, Checkpoints und
@@ -25,8 +31,21 @@ Projekt
   - FORMAT.md, RULES.md und README.md neu
 
 
+tako_playground.sh
+------------------
+
+Änderungen in 1.0:
+  - erste Version: Liste aller Animationen mit Bühne, Abspielen beim
+    Markieren, Schleife, Sprung per Nummer, Abnahme im Terminal mit O
+
+
 tako_render.sh
 --------------
+
+Änderungen in 1.1:
+  - aufgeräumt, keine sichtbare Änderung: Lesen der Animationsdatei und
+    Bauen der Bilder liegen jetzt in tools/tako_common.sh, das auch
+    tako_playground.sh nutzt
 
 Änderungen in 1.0:
   - erste Version: Animation im Terminal abspielen, GIF über
@@ -41,3 +60,10 @@ tako_save.sh
   - erste Version: Animationen prüfen, veraltete GIFs neu erzeugen,
     mit Notiz speichern, nach GitHub hochladen, Stand zeigen, neuesten
     Stand holen
+
+
+tako_common.sh
+--------------
+
+Änderungen in 1.0:
+  - erste Version: aus tako_render.sh 1.0 herausgelöst

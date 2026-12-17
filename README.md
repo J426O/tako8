@@ -20,8 +20,10 @@ tako8/
 │       ├── <name>.gif    Vorschau zum schnellen Anschauen, wird erzeugt
 │       └── notes.md      Wünsche und Entscheidungen zu dieser Animation
 └── tools/
-    ├── tako_render.sh    abspielen im Terminal und GIF erzeugen
-    └── tako_save.sh      prüfen, speichern und nach GitHub hochladen
+    ├── tako_playground.sh  alle Animationen durchsehen und abnehmen
+    ├── tako_render.sh      abspielen im Terminal und GIF erzeugen
+    ├── tako_save.sh        prüfen, speichern und nach GitHub hochladen
+    └── tako_common.sh      gemeinsamer Code der Werkzeuge
 ```
 
 Die `.txt` ist die einzige Quelle. Das GIF ist nur eine Vorschau und wird aus
@@ -39,6 +41,7 @@ cd ~/tako8
 ## Im Alltag
 
 ```bash
+./tools/tako_playground.sh                 # alle Animationen durchsehen und abnehmen
 ./tools/tako_render.sh beam_me_up          # im Terminal abspielen und GIF erzeugen
 ./tools/tako_render.sh --nur-gif beam_me_up
 ./tools/tako_render.sh --pruefen           # alle Animationen auf Fehler prüfen
@@ -49,6 +52,24 @@ cd ~/tako8
 
 `tako_save.sh` prüft vor dem Speichern alle Animationen und erzeugt veraltete
 GIFs selbst neu.
+
+## Durchsehen im Playground
+
+`./tools/tako_playground.sh` braucht ein Fenster ab 99c×20c. Links stehen alle
+Animationen mit Nummer, rechts spielt die markierte auf der Bühne.
+
+| Taste         | Wirkung                                              |
+|---------------|------------------------------------------------------|
+| ↑ ↓           | Animation wählen, sie spielt sofort                  |
+| Bild↑ Bild↓   | eine Seite weiter                                    |
+| Nummer, Enter | zu dieser Animation springen                         |
+| Enter         | noch einmal abspielen                                |
+| O             | im Terminal geprüft an/aus, schreibt in catalog.txt und notes.md |
+| L             | Schleife an/aus                                      |
+| Q             | beenden                                              |
+
+In der Liste heißt ▲ zu überarbeiten und ✔ im Terminal geprüft. Danach mit
+`./tools/tako_save.sh "Durchsicht"` speichern.
 
 ## Eine Animation ändern
 
@@ -69,7 +90,6 @@ GIFs selbst neu.
 
 ## Nächste Schritte
 
-1. Alle Animationen einmal in kitty ansehen und in `catalog.txt` abnehmen.
-2. Den Playground neu bauen, der die `.txt` direkt liest.
-3. Die 7 offenen Animationen überarbeiten.
-4. TAKO in die Script-Sammlung einbauen, über ui.sh.
+1. Alle Animationen im Playground ansehen und mit O abnehmen.
+2. Die 7 offenen Animationen überarbeiten.
+3. TAKO in die Script-Sammlung einbauen, über ui.sh.
