@@ -4,7 +4,7 @@
 #                      im Katalog als im Terminal geprüft abnehmen
 #
 # Autoren:  J426O, Claude (Anthropic) Opus 5.5
-# Version:  1.2
+# Version:  1.3
 # Datum:    2026-12-17
 #
 # Beschreibung:
@@ -45,15 +45,13 @@
 #   animations/<name>/notes.md     Zeile "Im Terminal geprüft" wird hier
 #                                  geändert
 #
+# Änderungen in 1.3:
+#   - markierte Zeile: nur Nummer und Name invertiert, ▲ und ✔ bleiben
+#     in ihrer Farbe statt als farbige Kästchen
+#
 # Änderungen in 1.2:
 #   - markierte Zeile in der Liste invertiert statt dunkelgrau, sie war
 #     kaum zu erkennen
-#
-# Änderungen in 1.1:
-#   - neu: S zeigt TAKO rechts, gespiegelt mit Blick nach links; A ändert
-#     den Abstand zum Rand der Bühne von 0 bis 3
-#   - neu: Zeile "Anfang/Ende" zeigt, ob die Animation so beginnt und
-#     endet, wie es ihre Art verlangt; Zeile "Größe" nennt die Art
 #
 # Ältere Änderungen: siehe changelog.txt
 
@@ -62,7 +60,7 @@
 # ---------------------------------------------------------------
 
 # Version des Scripts
-VERSION="1.2"
+VERSION="1.3"
 
 # Zeichenzählung in UTF-8
 export LC_CTYPE=C.UTF-8
@@ -348,7 +346,9 @@ liste_zeichnen() {
             kuerzen "${K_NAME[i]}" $((innen - 8))
             auffuellen "$nummer  $KURZ" $((innen - 1 - breite))
             if (( i == MARKE )); then
-                zeile="${BALKEN}${VOLL}${zeichen//"$RESET"/"$RESET$BALKEN"} ${RESET}"
+                # nur Nummer und Name invertiert, ▲ und ✔ bleiben in
+                # ihrer Farbe, invertiert wären es farbige Kästchen
+                zeile="${BALKEN}${VOLL}${RESET}${zeichen} "
             else
                 zeile="${VOLL}${zeichen} "
             fi

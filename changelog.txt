@@ -53,6 +53,10 @@ Projekt
 tako_playground.sh
 ------------------
 
+Änderungen in 1.3:
+  - markierte Zeile: nur Nummer und Name invertiert, ▲ und ✔ bleiben
+    in ihrer Farbe statt als farbige Kästchen
+
 Änderungen in 1.2:
   - markierte Zeile in der Liste invertiert statt dunkelgrau, sie war
     kaum zu erkennen
