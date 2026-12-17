@@ -1,0 +1,56 @@
+# TAKO-8 – Animation "Camouflage"
+# Aufbau der Datei: siehe FORMAT.md im Hauptordner
+
+name    Camouflage
+width   10
+source  Bewegungsstudie Entwurf 01
+
+color d #B6B6B6
+
+frame 3000
+0011111100
+0112222110
+1222222221
+1234223421
+1222222221
+0122222210
+1121221211
+1201201021
+frame 700
+00bbbbbb00
+0bbccccbb0
+bccccccccb
+bc34cc34cb
+bccccccccb
+0bccccccb0
+bbcbccbcbb
+bc0bc0b0cb
+frame 2200
+00cccccc00
+0cc0000cc0
+c00000000c
+c00d000d0c
+c00000000c
+0c000000c0
+cc0c00c0cc
+c00c00c00c
+frame 800
+00cccccc00
+0cc0000cc0
+c00000000c
+c0d000d00c
+c00000000c
+0c000000c0
+cc0c00c0cc
+c00c00c00c
+frame 180
+00cccccc00
+0cc0000cc0
+c00000000c
+c0cc00cc0c
+c00000000c
+0c000000c0
+cc0c00c0cc
+c00c00c00c
+frame 1300 = 3
+frame 400 = 2

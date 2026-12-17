@@ -1,0 +1,26 @@
+# TAKO-8 – Animation "Ready"
+# Aufbau der Datei: siehe FORMAT.md im Hauptordner
+
+name    Ready
+width   10
+source  Bash-Fassung 0.6 aus dem Prüfstand
+
+frame 1000
+0011111100
+0112222110
+1222222221
+1243224321
+1222222221
+0122222210
+1121221211
+1201201021
+frame 160
+0011111100
+0112222110
+1222222221
+1211221121
+1222222221
+0122222210
+1121221211
+1201201021
+frame 1800 = 1

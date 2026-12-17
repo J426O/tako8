@@ -1,0 +1,43 @@
+changelog.txt – Änderungen am Projekt TAKO-8
+============================================
+
+Autoren:  J426O, Claude (Anthropic) Opus 5.5
+
+Alle Änderungen am Projekt, an tako_render.sh und an tako_save.sh, je
+Abschnitt das Neueste oben. Änderungen an einzelnen Animationen stehen
+zusätzlich in der notes.md der Animation.
+
+
+Projekt
+-------
+
+Änderungen am 2026-12-17:
+  - Umzug aus der alten Ablage mit Dropbox, Checkpoints und
+    Projektgedächtnis in dieses Repository auf GitHub
+  - jede Animation in einem eigenen Ordner mit .txt, GIF und notes.md
+  - 73 Animationen aus den zuletzt freigegebenen Fassungen Bild für Bild
+    übertragen: 22 aus den Entwürfen vom 15. und 16.12., 27 aus Motion
+    Lab, Studien und historischen Seiten, 24 aus den Bash-Fassungen im
+    Prüfstand
+  - Clone, Muscle Flex und Swim entfernt
+  - catalog.txt mit Status je Animation: 66 freigegeben, 7 zu
+    überarbeiten; im Terminal geprüft ist noch keine
+  - FORMAT.md, RULES.md und README.md neu
+
+
+tako_render.sh
+--------------
+
+Änderungen in 1.0:
+  - erste Version: Animation im Terminal abspielen, GIF über
+    ImageMagick erzeugen, alle GIFs neu erzeugen, alle Animationen
+    prüfen
+
+
+tako_save.sh
+------------
+
+Änderungen in 1.0:
+  - erste Version: Animationen prüfen, veraltete GIFs neu erzeugen,
+    mit Notiz speichern, nach GitHub hochladen, Stand zeigen, neuesten
+    Stand holen
