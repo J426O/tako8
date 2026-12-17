@@ -15,7 +15,7 @@ alternating           | Alternating             | freigegeben   | ok    | Bash-F
 bad_encounter         | Bad Encounter           | freigegeben   | offen | Bad Encounter Entwurf 01
 beacon_xl             | Beacon XL               | freigegeben   | ok    | Beacon XL Entwurf 01
 beam_me_up            | Beam Me Up              | freigegeben   | offen | Beam Me Up Entwurf 01
-binary_crash          | Binary Crash            | freigegeben   | ok    | Bash-Fassung 0.8 aus dem Prüfstand
+binary_crash          | Binary Crash            | freigegeben   | offen | Bash-Fassung 0.8 aus dem Prüfstand
 bottle_hide           | Bottle Hide             | freigegeben   | ok    | Motion Lab 18
 braindance            | Braindance              | ueberarbeiten | offen | Motion Lab 28
 bubblegum             | Bubblegum               | freigegeben   | offen | Augenstudie Entwurf 01

@@ -1,7 +1,7 @@
 # Binary Crash
 
 - Status: freigegeben
-- Im Terminal geprüft: ja, 2026-12-17
+- Im Terminal geprüft: noch nicht
 - Quelle: Bash-Fassung 0.8 aus dem Prüfstand
 
 ## Umzug
