@@ -53,6 +53,10 @@ Projekt
 tako_playground.sh
 ------------------
 
+Änderungen in 1.2:
+  - markierte Zeile in der Liste invertiert statt dunkelgrau, sie war
+    kaum zu erkennen
+
 Änderungen in 1.1:
   - neu: S zeigt TAKO rechts, gespiegelt mit Blick nach links; A ändert
     den Abstand zum Rand der Bühne von 0 bis 3

@@ -4,7 +4,7 @@
 #                      im Katalog als im Terminal geprüft abnehmen
 #
 # Autoren:  J426O, Claude (Anthropic) Opus 5.5
-# Version:  1.1
+# Version:  1.2
 # Datum:    2026-12-17
 #
 # Beschreibung:
@@ -45,22 +45,24 @@
 #   animations/<name>/notes.md     Zeile "Im Terminal geprüft" wird hier
 #                                  geändert
 #
+# Änderungen in 1.2:
+#   - markierte Zeile in der Liste invertiert statt dunkelgrau, sie war
+#     kaum zu erkennen
+#
 # Änderungen in 1.1:
 #   - neu: S zeigt TAKO rechts, gespiegelt mit Blick nach links; A ändert
 #     den Abstand zum Rand der Bühne von 0 bis 3
 #   - neu: Zeile "Anfang/Ende" zeigt, ob die Animation so beginnt und
 #     endet, wie es ihre Art verlangt; Zeile "Größe" nennt die Art
 #
-# Änderungen in 1.0:
-#   - erste Version: Liste aller Animationen mit Bühne, Abspielen beim
-#     Markieren, Schleife, Sprung per Nummer, Abnahme im Terminal mit O
+# Ältere Änderungen: siehe changelog.txt
 
 # ---------------------------------------------------------------
 # Abschnitt 1: Einstellungen
 # ---------------------------------------------------------------
 
 # Version des Scripts
-VERSION="1.1"
+VERSION="1.2"
 
 # Zeichenzählung in UTF-8
 export LC_CTYPE=C.UTF-8
@@ -72,7 +74,9 @@ GEDAEMPFT=$'\e[38;5;245m'
 RAHMEN=$'\e[38;5;240m'
 GRUEN=$'\e[32m'
 GELB=$'\e[33m'
-BALKEN=$'\e[48;5;237m'
+# Markierte Zeile invertiert, Schrift und Hintergrund getauscht, damit
+# sie in jedem Farbschema deutlich zu sehen ist
+BALKEN=$'\e[7m'
 
 # Scriptordner, Projektordner und eigener Dateiname
 SCRIPT_ORDNER="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd -P)"
