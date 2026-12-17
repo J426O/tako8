@@ -4,13 +4,18 @@ changelog.txt – Änderungen am Projekt TAKO-8
 Autoren:  J426O, Claude (Anthropic) Opus 5.5
 
 Alle Änderungen am Projekt, an tako_playground.sh, tako_render.sh,
-tako_save.sh und tako_common.sh, je
+tako_save.sh, tako_package.sh und tako_common.sh, je
 Abschnitt das Neueste oben. Änderungen an einzelnen Animationen stehen
 zusätzlich in der notes.md der Animation.
 
 
 Projekt
 -------
+
+Änderungen am 2026-12-17, vierter Stand:
+  - Aufträge und offene Fragen aus packages.md in die notes.md der
+    Animationen übernommen, Abschnitte "Auftrag" und "Offene Frage"
+  - neues Werkzeug tako_package.sh für die Arbeit mit ChatGPT
 
 Änderungen am 2026-12-17, dritter Stand:
   - neue Grundsätze: nur die linke Fassung wird gezeichnet, TAKO rechts
@@ -85,6 +90,14 @@ tako_save.sh
   - erste Version: Animationen prüfen, veraltete GIFs neu erzeugen,
     mit Notiz speichern, nach GitHub hochladen, Stand zeigen, neuesten
     Stand holen
+
+
+tako_package.sh
+---------------
+
+Änderungen in 1.0:
+  - erste Version: Archiv mit Unterpäckchen für alle ungeprüften
+    Animationen, Übernahme einer fertigen .txt mit Prüfung
 
 
 tako_common.sh

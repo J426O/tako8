@@ -13,3 +13,7 @@ Pupillen nach rechts, Scanlinien beibehalten, Brille mit Auf- und Absetzen nach 
 
 Am 2026-12-17 aus der oben genannten Quelle Bild für Bild übertragen.
 Bitte einmal mit `./tools/tako_render.sh scanning` im Terminal ansehen und in catalog.txt bei kitty `ok` eintragen, wenn es stimmt.
+
+## Auftrag
+
+Wie Overclock: am Ende Brille absetzen und mit Ready enden.

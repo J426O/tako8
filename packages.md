@@ -7,10 +7,15 @@ Animation. Für jedes Päckchen bekommt die KI nur:
 - `animations/<ordner>/notes.md`
 - `RULES.md` und `FORMAT.md`
 
+Am einfachsten: `./tools/tako_package.sh --alle` packt alle Animationen ohne
+Häkchen in ein Archiv mit Unterpäckchen, die Aufträge stehen in der
+`notes.md` jeder Animation. Diese Liste ist die Übersicht dazu.
+
 Ablauf je Päckchen:
 
 1. Dateien hochladen, dazu den Auftrag aus der Tabelle.
-2. Die zurückgegebene `.txt` in den Ordner legen.
+2. Die zurückgegebene `.txt` mit `./tools/tako_package.sh --zurueck <datei>`
+   übernehmen.
 3. `./tools/tako_playground.sh`: ansehen, die Zeile „Anfang/Ende“ muss ✔ zeigen.
 4. Passt es: mit O abnehmen, in diesem Dokument das Päckchen abhaken und
    `./tools/tako_save.sh "<Name> überarbeitet"`.

@@ -10,7 +10,9 @@ Animation pro Runde und gibst nur die geänderte Datei zurück.
 
 ## Was du bekommst
 
-Ein Päckchen aus `packages.md`, dazu:
+Ein Unterpäckchen mit einer `TASK.md`. Sie sagt, ob du ändern, erst Jango
+fragen oder nur ansehen sollst. Bearbeite immer nur das eine Unterpäckchen,
+das Jango nennt. Dazu:
 
 - `animations/<name>/<name>.txt` – Pixel und Ablauf, die einzige Quelle
 - `animations/<name>/notes.md` – Jangos Wünsche und bisherige Entscheidungen

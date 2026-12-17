@@ -24,6 +24,7 @@ tako8/
     ├── tako_playground.sh  alle Animationen durchsehen und abnehmen
     ├── tako_render.sh      abspielen im Terminal und GIF erzeugen
     ├── tako_save.sh        prüfen, speichern und nach GitHub hochladen
+    ├── tako_package.sh     Päckchen für ChatGPT schnüren und Ergebnisse übernehmen
     └── tako_common.sh      gemeinsamer Code der Werkzeuge
 ```
 
@@ -80,14 +81,27 @@ In der Liste heißt ▲ zu überarbeiten und ✔ im Terminal geprüft. Die Zeile
 „Anfang/Ende“ zeigt, ob die Animation mit Ready beginnt und endet. Danach mit
 `./tools/tako_save.sh "Durchsicht"` speichern.
 
-## Eine Animation ändern
+## Mit ChatGPT arbeiten
 
-1. Das nächste Päckchen aus `packages.md` nehmen und an die KI geben:
-   `<name>.txt`, `notes.md`, `RULES.md` und `FORMAT.md`, dazu den Auftrag.
-2. Die geänderte `<name>.txt` zurück in den Ordner legen.
-3. `./tools/tako_render.sh <name>` – ansehen in kitty und als GIF.
-4. Passt es: in `catalog.txt` den Status setzen und
-   `./tools/tako_save.sh "<Name> freigegeben"`.
+```bash
+./tools/tako_package.sh --alle                       # Archiv in die Downloads
+./tools/tako_package.sh --zurueck ~/Downloads/yawn.txt   # Ergebnis übernehmen
+```
+
+`--alle` packt alle Animationen ohne Häkchen in ein ZIP: je Animation ein
+Unterordner mit `.txt`, `notes.md` und einer `TASK.md` mit genau einem
+Auftrag. Der Auftrag kommt aus der `notes.md`: Abschnitt „Auftrag“ oder „Was
+noch zu tun ist“ heißt ändern, „Offene Frage“ heißt erst dich fragen, sonst
+nur ansehen und dich fragen.
+
+1. Das Archiv bei ChatGPT hochladen und sagen: „Mach jetzt nur 01_…“.
+2. Die zurückgegebene `.txt` herunterladen und mit `--zurueck` übernehmen.
+   Das Werkzeug prüft sie sofort und legt sie an die richtige Stelle.
+3. Im Playground ansehen, mit O abnehmen,
+   `./tools/tako_save.sh "<Name> überarbeitet"`.
+
+Was dich an einer Animation stört, schreibst du einfach als Abschnitt
+`## Auftrag` in ihre `notes.md`. Beim nächsten Archiv ist es dabei.
 
 ## Stand am 2026-12-17
 
