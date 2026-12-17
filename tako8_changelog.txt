@@ -1,5 +1,5 @@
-changelog.txt – Änderungen am Projekt TAKO-8
-============================================
+tako8_changelog.txt – Änderungen am Projekt TAKO-8
+==================================================
 
 Autoren:  J426O, Claude (Anthropic) Opus 5.5
 
@@ -11,6 +11,13 @@ zusätzlich in der notes.md der Animation.
 
 Projekt
 -------
+
+Änderungen am 2026-12-17, fünfter Stand:
+  - changelog.txt heißt jetzt tako8_changelog.txt, damit sie im Ordner
+    collection nicht mit der changelog.txt der Script-Sammlung
+    verwechselt wird
+  - Umriss und Körper folgen im Terminal dem Farbschema aus ui.sh,
+    siehe tako_common.sh 1.2 und FORMAT.md
 
 Änderungen am 2026-12-17, vierter Stand:
   - Aufträge und offene Fragen aus packages.md in die notes.md der
@@ -76,6 +83,12 @@ tako_playground.sh
 tako_render.sh
 --------------
 
+Änderungen in 1.4:
+  - im Terminal und mit --bilder Umriss und Körper in den Farben des
+    Farbschemas aus ui.sh, das GIF bleibt in TAKOs eigenen Farben
+  - Fehler behoben: VERSION im Code stand noch auf 1.2, der Kopf auf
+    1.3
+
 Änderungen in 1.3:
   - neu: --bilder gibt die Ruhe-Pose und die Bilder der genannten
     Animationen fertig gezeichnet aus, für TAKO im Startmenü von
@@ -116,6 +129,10 @@ tako_package.sh
 
 tako_common.sh
 --------------
+
+Änderungen in 1.2:
+  - neu: Umriss und Körper in den Farben des Farbschemas aus ui.sh,
+    gelesen aus ui.txt; ohne Schema TAKOs eigene Farben
 
 Änderungen in 1.1:
   - neu: anchor, kind und mirror in der Animationsdatei, Spiegeln für

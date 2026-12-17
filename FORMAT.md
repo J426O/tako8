@@ -101,6 +101,11 @@ alle Animationen:
 
 Pupillen sind immer `3`, die Sonnenbrille ist `5`.
 
+Umriss `1` und Körper `2` folgen im Terminal dem Farbschema aus ui.sh der
+Script-Sammlung, z. B. bei Tears in the Rain Bernstein statt Violett und Pink.
+Die Animation zeichnet trotzdem immer mit `1` und `2`; das GIF bleibt in den
+Farben aus der Tabelle.
+
 Weitere Farben legt eine Animation selbst fest, mit den Zeichen `d` bis `z`:
 
 ```

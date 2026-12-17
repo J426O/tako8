@@ -9,12 +9,12 @@ um sie anzusehen und zu speichern.
 
 ```
 tako8/
-├── README.md         diese Datei
-├── RULES.md          Arbeitsregeln für KI-Assistenten (ChatGPT, Claude)
-├── FORMAT.md         Aufbau einer Animationsdatei
-├── catalog.txt       alle Animationen mit Status, eine Zeile je Animation
-├── packages.md       Arbeitsliste: kleine Päckchen, je eine Animation
-├── changelog.txt     was sich wann geändert hat
+├── README.md            diese Datei
+├── RULES.md             Arbeitsregeln für KI-Assistenten (ChatGPT, Claude)
+├── FORMAT.md            Aufbau einer Animationsdatei
+├── catalog.txt          alle Animationen mit Status, eine Zeile je Animation
+├── packages.md          Arbeitsliste: kleine Päckchen, je eine Animation
+├── tako8_changelog.txt  was sich wann geändert hat
 ├── animations/
 │   └── <name>/
 │       ├── <name>.txt    Pixel und Ablauf, die einzige Quelle

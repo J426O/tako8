@@ -54,7 +54,7 @@
 #   - markierte Zeile in der Liste invertiert statt dunkelgrau, sie war
 #     kaum zu erkennen
 #
-# Ältere Änderungen: siehe changelog.txt
+# Ältere Änderungen: siehe tako8_changelog.txt
 
 # ---------------------------------------------------------------
 # Abschnitt 1: Einstellungen

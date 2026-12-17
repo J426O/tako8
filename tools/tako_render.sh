@@ -4,7 +4,7 @@
 #                  zum schnellen Anschauen speichern
 #
 # Autoren:  J426O, Claude (Anthropic) Opus 5.5
-# Version:  1.3
+# Version:  1.4
 # Datum:    2026-12-17
 #
 # Beschreibung:
@@ -59,17 +59,18 @@
 #   Fehlende oder fehlerhafte Animationen fehlen in der Ausgabe, die
 #   Meldung geht auf die Fehlerausgabe.
 #
+# Änderungen in 1.4:
+#   - im Terminal und mit --bilder Umriss und Körper in den Farben des
+#     Farbschemas aus ui.sh, das GIF bleibt in TAKOs eigenen Farben
+#   - Fehler behoben: VERSION im Code stand noch auf 1.2, der Kopf auf
+#     1.3
+#
 # Änderungen in 1.3:
 #   - neu: --bilder gibt die Ruhe-Pose und die Bilder der genannten
 #     Animationen fertig gezeichnet aus, für TAKO im Startmenü von
 #     collection_starter.sh
 #
-# Änderungen in 1.2:
-#   - neu: --rechts spielt die Animation gespiegelt ab, für TAKO rechts
-#   - --pruefen zeigt zusätzlich Hinweise, wenn eine Animation nicht so
-#     beginnt oder endet, wie es ihre Art verlangt
-#
-# Ältere Änderungen: siehe changelog.txt
+# Ältere Änderungen: siehe tako8_changelog.txt
 
 # Nicht jede Hilfsvariable wird überall genutzt, deshalb keine Warnung
 # für ungenutzte Variablen
@@ -80,7 +81,7 @@
 # ---------------------------------------------------------------
 
 # Version des Scripts
-VERSION="1.2"
+VERSION="1.4"
 
 # Zeichenzählung in UTF-8
 export LC_CTYPE=C.UTF-8
@@ -258,7 +259,14 @@ gif_schreiben() {
             for ((x = -1; x <= A_BREITE; x++)); do
                 c=0
                 (( y >= 0 && y < 8 && x >= 0 && x < A_BREITE )) && c=${reihe[y]:x:1}
-                if [ "$c" = 0 ]; then h=$hg; else h=${FARBE[$c]}; fi
+                # das GIF immer in TAKOs eigenen Farben, nicht im
+                # Farbschema von ui.sh
+                case $c in
+                    0) h=$hg ;;
+                    1) h=$TAKO_EIGEN_UMRISS ;;
+                    2) h=$TAKO_EIGEN_KOERPER ;;
+                    *) h=${FARBE[$c]} ;;
+                esac
                 ppm+="$((16#${h:0:2})) $((16#${h:2:2})) $((16#${h:4:2})) "
             done
             ppm+=$'\n'
@@ -270,7 +278,11 @@ gif_schreiben() {
         if [ -n "${F_TEXT[n]}" ]; then
             while read -r cx cy fz text; do
                 [ -z "$cx" ] && continue
-                h=${FARBE[$fz]}
+                case $fz in
+                    1) h=$TAKO_EIGEN_UMRISS ;;
+                    2) h=$TAKO_EIGEN_KOERPER ;;
+                    *) h=${FARBE[$fz]} ;;
+                esac
                 for ((k = 0; k < ${#text}; k++)); do
                     (( cx + k < A_BREITE )) || break
                     zeichnen+=(-fill "$GIF_HINTERGRUND" -draw "rectangle $(((cx + k + 1) * px)),$(((cy * 2 + 1) * px)) $(((cx + k + 2) * px - 1)),$(((cy * 2 + 3) * px - 1))")

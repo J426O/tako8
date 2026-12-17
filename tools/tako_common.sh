@@ -4,7 +4,7 @@
 #                  lesen und ein Bild in Terminalzeilen umwandeln
 #
 # Autoren:  J426O, Claude (Anthropic) Opus 5.5
-# Version:  1.1
+# Version:  1.2
 # Datum:    2026-12-17
 #
 # Beschreibung:
@@ -12,15 +12,27 @@
 #   und nicht selbst gestartet. Den Aufbau der Animationsdatei beschreibt
 #   FORMAT.md im Hauptordner.
 #
+#   Umriss und Körper, die Farben 1 und 2, folgen dem Farbschema aus
+#   ui.sh der Script-Sammlung: ui.sh schreibt sie als UI_TAKO_UMRISS
+#   und UI_TAKO_KOERPER in ui.txt. Ohne Schema oder ohne ui.txt gelten
+#   TAKOs eigene Farben Violett und Pink. Die GIF-Vorschau bleibt immer
+#   in TAKOs eigenen Farben (TAKO_EIGEN_UMRISS, TAKO_EIGEN_KOERPER).
+#
 # Dateien:
 #   tools/tako_common.sh   dieser gemeinsame Code
+#   ../ui.txt              Einstellungen von ui.sh, wenn das Projekt im
+#                          Ordner collection liegt; ein anderer Ort über
+#                          TAKO_UI_DATEI, nur gelesen
+#
+# Änderungen in 1.2:
+#   - neu: Umriss und Körper in den Farben des Farbschemas aus ui.sh,
+#     gelesen aus ui.txt; ohne Schema TAKOs eigene Farben
 #
 # Änderungen in 1.1:
 #   - neu: anchor, kind und mirror in der Animationsdatei, Spiegeln für
 #     TAKO rechts, Prüfen von Anfang und Ende, Bild als Ausschnitt bauen
 #
-# Änderungen in 1.0:
-#   - erste Version: aus tako_render.sh 1.0 herausgelöst
+# Ältere Änderungen: siehe tako8_changelog.txt
 
 # Die Daten werden von den Scripts gelesen, die diese Datei einbinden
 # shellcheck disable=SC2034
@@ -29,11 +41,43 @@
 ROT=${ROT:-$'\e[1;31m'}
 RESET=${RESET:-$'\e[0m'}
 
-# Grundfarben aller Animationen, Zeichen 0 bis c (0 = leer)
+# TAKOs eigene Farben für Umriss und Körper, auch für die GIF-Vorschau
+TAKO_EIGEN_UMRISS=8308FF
+TAKO_EIGEN_KOERPER=FF0883
+
+# Grundfarben aller Animationen, Zeichen 0 bis c (0 = leer); 1 und 2
+# ersetzt tako_farbschema aus dem Farbschema von ui.sh
 declare -A GRUNDFARBE=(
-    [1]=8308FF [2]=FF0883 [3]=0D1926 [4]=B4E1FD [5]=000000 [6]=FF8308
-    [7]=08FF83 [8]=0883FF [9]=83FF08 [a]=FF8E1E [b]=424242 [c]=363636
+    [1]=$TAKO_EIGEN_UMRISS [2]=$TAKO_EIGEN_KOERPER [3]=0D1926 [4]=B4E1FD
+    [5]=000000 [6]=FF8308 [7]=08FF83 [8]=0883FF [9]=83FF08 [a]=FF8E1E
+    [b]=424242 [c]=363636
 )
+
+# Umriss und Körper aus dem Farbschema von ui.sh übernehmen. ui.txt
+# liegt im Ordner collection, das Projekt in collection/tako8; ein
+# anderer Ort über TAKO_UI_DATEI. Hat ein Script ui.sh schon
+# eingebunden, gilt dessen UI_DATEI. Leere oder ungültige Werte lassen
+# TAKOs eigene Farben stehen
+# Aufruf:   tako_farbschema
+# Ergebnis: GRUNDFARBE[1] und GRUNDFARBE[2]; TAKO_SCHEMA 1 = übernommen
+tako_farbschema() {
+    local datei schluessel wert umriss="" koerper=""
+    datei=${TAKO_UI_DATEI:-${UI_DATEI:-"$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/../.." && pwd -P)/ui.txt"}}
+    TAKO_SCHEMA=0
+    [ -r "$datei" ] || return 0
+    while IFS='=' read -r schluessel wert; do
+        wert=${wert%\"}; wert=${wert#\"}
+        case $schluessel in
+            UI_TAKO_UMRISS)  umriss=$wert ;;
+            UI_TAKO_KOERPER) koerper=$wert ;;
+        esac
+    done < "$datei"
+    [[ $umriss =~ ^[0-9A-Fa-f]{6}$ && $koerper =~ ^[0-9A-Fa-f]{6}$ ]] || return 0
+    GRUNDFARBE[1]=${umriss^^}
+    GRUNDFARBE[2]=${koerper^^}
+    TAKO_SCHEMA=1
+}
+tako_farbschema
 
 # Ruhebild Ready, gezeichnet für TAKO links mit Blick nach rechts; jede
 # Animation beginnt und endet damit, siehe FORMAT.md
