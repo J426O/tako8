@@ -76,6 +76,11 @@ tako_playground.sh
 tako_render.sh
 --------------
 
+Änderungen in 1.3:
+  - neu: --bilder gibt die Ruhe-Pose und die Bilder der genannten
+    Animationen fertig gezeichnet aus, für TAKO im Startmenü von
+    collection_starter.sh
+
 Änderungen in 1.2:
   - neu: --rechts spielt die Animation gespiegelt ab, für TAKO rechts
   - --pruefen zeigt zusätzlich Hinweise, wenn eine Animation nicht so

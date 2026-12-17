@@ -4,7 +4,7 @@
 #                  zum schnellen Anschauen speichern
 #
 # Autoren:  J426O, Claude (Anthropic) Opus 5.5
-# Version:  1.2
+# Version:  1.3
 # Datum:    2026-12-17
 #
 # Beschreibung:
@@ -25,11 +25,14 @@
 #   ./tools/tako_render.sh --pruefen             alle .txt auf Fehler prüfen,
 #                                                dazu Hinweise zu Anfang und Ende
 #   ./tools/tako_render.sh --rechts <name>       abspielen als TAKO rechts
+#   ./tools/tako_render.sh --bilder <name> …     Bilder fertig gezeichnet
+#                                                ausgeben, für andere Scripts
 #   ./tools/tako_render.sh --hilfe               Hilfe anzeigen (auch -h)
 #   <name> ist der Ordnername, z. B. beam_me_up, oder der Pfad zur .txt.
 #
 # Rückgabewert:
-#   0    fertig, mit q beendet oder Hilfe angezeigt
+#   0    fertig, mit q beendet oder Hilfe angezeigt; bei --bilder auch,
+#        wenn einzelne Animationen fehlen oder fehlerhaft sind
 #   1    unbekannter Parameter, Datei fehlt oder ist fehlerhaft,
 #        ImageMagick fehlt, Start als root
 #   130  mit Ctrl+C abgebrochen
@@ -46,15 +49,25 @@
 #   animations/<name>/<name>.gif   die Vorschau, wird hier erzeugt
 #   FORMAT.md                      Aufbau der .txt
 #
+# Ausgabe von --bilder, eine Zeile je Eintrag, Teile mit Tab getrennt:
+#   F <ms>      ein Bild und wie lange es steht; die ersten vier Zeilen
+#               Z danach gehören zu ihm, das erste Bild ist die
+#               Ruhe-Pose mit 0
+#   Z <zeile>   eine Terminalzeile des Bildes aus halben Blöcken ▀▄ in
+#               Truecolor, 10 Zeichen breit bei TAKO in Normalgröße
+#   A <name>    Beginn einer Animation, danach ihre Bilder
+#   Fehlende oder fehlerhafte Animationen fehlen in der Ausgabe, die
+#   Meldung geht auf die Fehlerausgabe.
+#
+# Änderungen in 1.3:
+#   - neu: --bilder gibt die Ruhe-Pose und die Bilder der genannten
+#     Animationen fertig gezeichnet aus, für TAKO im Startmenü von
+#     collection_starter.sh
+#
 # Änderungen in 1.2:
 #   - neu: --rechts spielt die Animation gespiegelt ab, für TAKO rechts
 #   - --pruefen zeigt zusätzlich Hinweise, wenn eine Animation nicht so
 #     beginnt oder endet, wie es ihre Art verlangt
-#
-# Änderungen in 1.1:
-#   - aufgeräumt, keine sichtbare Änderung: Lesen der Animationsdatei und
-#     Bauen der Bilder liegen jetzt in tools/tako_common.sh, das auch
-#     tako_playground.sh nutzt
 #
 # Ältere Änderungen: siehe changelog.txt
 
@@ -115,6 +128,8 @@ hilfe_zeigen() {
     echo "  --pruefen               alle Animationsdateien auf Fehler prüfen,"
     echo "                          dazu Hinweise zu Anfang und Ende"
     echo "  --rechts                beim Abspielen TAKO rechts, gespiegelt"
+    echo "  --bilder <name> …       Ruhe-Pose und Bilder fertig gezeichnet"
+    echo "                          ausgeben, für andere Scripts"
     echo "  --hilfe                 Diese Hilfe anzeigen"
     echo
     echo "<name> ist der Ordnername unter animations, z. B. beam_me_up, oder"
@@ -305,6 +320,7 @@ fi
 AKTION=beides
 SEITE=links
 NAME=""
+NAMEN=()
 for parameter in "$@"; do
     case $parameter in
         --hilfe|-h) hilfe_zeigen; exit 0 ;;
@@ -313,14 +329,38 @@ for parameter in "$@"; do
         --alle) AKTION=alle ;;
         --pruefen) AKTION=pruefen ;;
         --rechts) SEITE=rechts ;;
+        --bilder) AKTION=bilder ;;
         -*)
             fehler "Unbekannter Parameter: $parameter"
             echo
             hilfe_zeigen
             exit 1 ;;
-        *) NAME=$parameter ;;
+        *) NAME=$parameter NAMEN+=("$parameter") ;;
     esac
 done
+
+# Bilder fertig gezeichnet ausgeben, Format siehe Kopf: zuerst die
+# Ruhe-Pose, dann je Animation ihre Bilder
+if [ "$AKTION" = bilder ]; then
+    A_BREITE=10 F_ZEILEN=("${READY_BILD[*]}") F_TEXT=("")
+    for zeichen in "${!GRUNDFARBE[@]}"; do
+        FARBE["$zeichen"]=${GRUNDFARBE["$zeichen"]}
+    done
+    bild_bauen 0
+    printf 'F\t0\n'
+    printf 'Z\t%s\n' "${BILD_ZEILEN[@]}"
+    for name in "${NAMEN[@]}"; do
+        datei_finden "$name" 2>/dev/null || continue
+        datei_lesen "$ANIM_DATEI" || continue
+        printf 'A\t%s\n' "${name##*/}"
+        for nr in "${!F_ZEILEN[@]}"; do
+            bild_bauen "$nr"
+            printf 'F\t%s\n' "${F_MS[nr]}"
+            printf 'Z\t%s\n' "${BILD_ZEILEN[@]}"
+        done
+    done
+    exit 0
+fi
 
 case $AKTION in
     alle|pruefen)
