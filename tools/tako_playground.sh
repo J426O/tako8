@@ -46,8 +46,9 @@
 #                                  geändert
 #
 # Änderungen in 1.3:
-#   - markierte Zeile: nur Nummer und Name invertiert, ▲ und ✔ bleiben
-#     in ihrer Farbe statt als farbige Kästchen
+#   - markierte Zeile: nur Nummer und Name invertiert, der Balken ist
+#     in jeder Zeile gleich lang und endet ein Leerzeichen vor ▲ und ✔,
+#     die in ihrer Farbe bleiben statt als farbige Kästchen
 #
 # Änderungen in 1.2:
 #   - markierte Zeile in der Liste invertiert statt dunkelgrau, sie war
@@ -325,7 +326,7 @@ liste_hoehe() {
 # Liste der Animationen zeichnen
 # Aufruf:   liste_zeichnen
 liste_zeichnen() {
-    local i r innen=$((LISTE_BREITE - 2)) zeile zeichen nummer breite
+    local i r innen=$((LISTE_BREITE - 2)) zeile zeichen nummer breite luecke
     liste_hoehe
     (( MARKE >= 0 && MARKE < OBEN )) && OBEN=$MARKE
     (( MARKE >= OBEN + LH )) && OBEN=$((MARKE - LH + 1))
@@ -343,14 +344,17 @@ liste_zeichnen() {
                 (( breite )) && { zeichen+=" "; breite=$((breite + 1)); }
                 zeichen+="${GRUEN}✔${RESET}"; breite=$((breite + 1))
             fi
-            kuerzen "${K_NAME[i]}" $((innen - 8))
-            auffuellen "$nummer  $KURZ" $((innen - 1 - breite))
+            # Nummer und Name in fester Breite, dahinter ein Leerzeichen
+            # und rechtsbündig ▲ und ✔ in höchstens 3 Zeichen
+            kuerzen "${K_NAME[i]}" $((innen - 10))
+            auffuellen "$nummer  $KURZ" $((innen - 5))
+            printf -v luecke '%*s' $((4 - breite)) ''
             if (( i == MARKE )); then
                 # nur Nummer und Name invertiert, ▲ und ✔ bleiben in
                 # ihrer Farbe, invertiert wären es farbige Kästchen
-                zeile="${BALKEN}${VOLL}${RESET}${zeichen} "
+                zeile="${BALKEN}${VOLL}${RESET}${luecke}${zeichen} "
             else
-                zeile="${VOLL}${zeichen} "
+                zeile="${VOLL}${luecke}${zeichen} "
             fi
             printf '%s' "$zeile"
         else
